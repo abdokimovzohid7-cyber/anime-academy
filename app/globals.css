@@ -294,3 +294,49 @@ html[data-theme="dark"] .footer a.level-brand .level-logo-image{
   filter:invert(1)!important;
   mix-blend-mode:screen!important;
 }
+
+
+/* Hero typography: uppercase headline with a continuous light sweep */
+.hero .hero-title-shine{
+  text-transform:uppercase;
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  background:linear-gradient(110deg,#17344d 0%,#17344d 28%,#69b8df 42%,#ffffff 49%,#78c8ec 56%,#17344d 72%,#17344d 100%);
+  background-size:260% 100%;
+  background-position:100% 0;
+  -webkit-background-clip:text;
+  background-clip:text;
+  animation:hero-title-light 5.5s linear infinite;
+}
+.hero .hero-title-shine span,
+.hero .hero-title-shine em{
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+}
+.hero .hero-description{
+  color:transparent;
+  -webkit-text-fill-color:transparent;
+  background:linear-gradient(100deg,#6f879b 0%,#6f879b 35%,#a6e3ff 48%,#ffffff 52%,#75c9ef 60%,#6f879b 78%,#6f879b 100%);
+  background-size:240% 100%;
+  background-position:100% 0;
+  -webkit-background-clip:text;
+  background-clip:text;
+  animation:hero-description-flow 8s ease-in-out infinite;
+}
+@keyframes hero-title-light{
+  0%{background-position:100% 0}
+  100%{background-position:-160% 0}
+}
+@keyframes hero-description-flow{
+  0%,100%{background-position:100% 0}
+  50%{background-position:-140% 0}
+}
+html[data-theme="dark"] .hero .hero-title-shine{
+  background-image:linear-gradient(110deg,#f0f7ff 0%,#f0f7ff 28%,#76c8ee 42%,#ffffff 49%,#9adfff 56%,#f0f7ff 72%,#f0f7ff 100%);
+}
+html[data-theme="dark"] .hero .hero-description{
+  background-image:linear-gradient(100deg,#a9bdce 0%,#a9bdce 35%,#c7efff 48%,#ffffff 52%,#85d5f5 60%,#a9bdce 78%,#a9bdce 100%);
+}
+@media(prefers-reduced-motion:reduce){
+  .hero .hero-title-shine,.hero .hero-description{animation:none;background-position:50% 0}
+}
