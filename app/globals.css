@@ -1872,3 +1872,20 @@ main > .courses .course-card-content .course-thumb-wrap .course-thumb {
   }
 }
 
+/* Center the course image frame in the card content area, not against its left edge. */
+main .course-card .course-card-content > .course-thumb-wrap {
+  position: relative !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  width: 84% !important;
+  max-width: 310px !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+@media (max-width: 760px) {
+  main .course-card .course-card-content > .course-thumb-wrap {
+    width: 84% !important;
+    max-width: 290px !important;
+  }
+}
+
