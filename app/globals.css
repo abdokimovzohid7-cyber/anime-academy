@@ -1960,7 +1960,7 @@ main .course-card .course-card-content > .course-thumb-wrap {
   align-self: center !important;
   width: min(100%, 350px) !important;
   max-width: 100% !important;
-  height: 190px !important;
+  height: 210px !important;
   margin: 0 auto 8px !important;
   border-radius: 16px !important;
   overflow: hidden !important;
@@ -1975,7 +1975,7 @@ main .course-card .course-card-content > .course-thumb-wrap > .course-thumb {
   padding: 0 !important;
   object-fit: contain !important;
   object-position: center !important;
-  transform: scale(1.22) !important;
+  transform: scale(1.56) !important;
   transform-origin: center center !important;
   border-radius: 0 !important;
 }
@@ -1997,7 +1997,7 @@ main .course-card p {
   }
   main .course-card .course-card-content > .course-thumb-wrap {
     width: min(100%, 320px) !important;
-    height: 174px !important;
+    height: 190px !important;
     margin-bottom: 7px !important;
     border-radius: 14px !important;
     clip-path: inset(0 round 14px) !important;
