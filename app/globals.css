@@ -1450,3 +1450,26 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
     animation: contour-angle-spin 2.4s linear infinite !important;
   }
 }
+
+/* Slightly lengthen the moving contour highlight without changing its path or speed. */
+.hero-anime-wrap .hero-anime-edge-light {
+  mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 350deg,
+    rgba(255,255,255,.18) 351deg,
+    rgba(255,255,255,.68) 354deg,
+    #fff 356deg,
+    rgba(255,255,255,.68) 358deg,
+    transparent 360deg
+  ) !important;
+  -webkit-mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 350deg,
+    rgba(255,255,255,.18) 351deg,
+    rgba(255,255,255,.68) 354deg,
+    #fff 356deg,
+    rgba(255,255,255,.68) 358deg,
+    transparent 360deg
+  ) !important;
+}
+
