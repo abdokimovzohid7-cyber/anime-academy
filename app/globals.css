@@ -1777,3 +1777,33 @@ main > .courses .course-arrow {
   }
 }
 
+/* Final course-card spacing and smooth image corners. */
+main > .courses .course-card-content {
+  margin-top: 10px !important;
+}
+main > .courses .course-card-content .course-thumb {
+  margin-top: 0 !important;
+  margin-bottom: 8px !important;
+  height: 166px !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  clip-path: inset(0 round 16px) !important;
+  object-fit: cover !important;
+}
+main > .courses .course-tag {
+  margin-bottom: 7px !important;
+}
+main > .courses .course-card h3 {
+  margin-top: 5px !important;
+}
+@media (max-width: 760px) {
+  main > .courses .course-card-content {
+    margin-top: 8px !important;
+  }
+  main > .courses .course-card-content .course-thumb {
+    height: 158px !important;
+    border-radius: 14px !important;
+    clip-path: inset(0 round 14px) !important;
+  }
+}
+
