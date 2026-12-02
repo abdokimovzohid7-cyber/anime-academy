@@ -650,3 +650,35 @@ html[data-theme="dark"] main>.intro .text-link{
 @media(prefers-reduced-motion:reduce){
   main>.intro h2 span{animation:none!important;background-position:50% 0!important}
 }
+
+
+/* Glass card for the philosophy copy: translucent white, with softened corners */
+main>.intro .intro-content{
+  position:relative;isolation:isolate;
+  padding:clamp(28px,4.2vw,64px)!important;
+  gap:clamp(28px,5vw,76px)!important;
+  border:1px solid rgba(255,255,255,.82)!important;
+  border-radius:30px!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.84),rgba(250,253,255,.70) 52%,rgba(239,249,255,.62))!important;
+  box-shadow:0 24px 70px rgba(45,105,145,.10),inset 0 1px 0 rgba(255,255,255,.95)!important;
+  -webkit-backdrop-filter:blur(18px) saturate(1.18)!important;
+  backdrop-filter:blur(18px) saturate(1.18)!important;
+}
+main>.intro .intro-content::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;border-radius:inherit;
+  background:radial-gradient(ellipse at 0% 0%,rgba(255,255,255,.72),transparent 58%);
+}
+main>.intro .intro-content h2{margin:0!important}
+main>.intro .intro-content .intro-text{max-width:520px}
+main>.intro .intro-content .intro-text p{line-height:1.9!important}
+html[data-theme="dark"] main>.intro .intro-content{
+  border-color:rgba(190,225,247,.18)!important;
+  background:linear-gradient(135deg,rgba(16,34,49,.80),rgba(20,43,60,.70) 52%,rgba(24,51,70,.62))!important;
+  box-shadow:0 24px 70px rgba(0,0,0,.22),inset 0 1px 0 rgba(220,243,255,.10)!important;
+}
+html[data-theme="dark"] main>.intro .intro-content::before{
+  background:radial-gradient(ellipse at 0% 0%,rgba(155,213,244,.10),transparent 58%);
+}
+@media(max-width:760px){
+  main>.intro .intro-content{padding:24px 20px!important;border-radius:22px!important;gap:20px!important}
+}
