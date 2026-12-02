@@ -80,7 +80,7 @@ export default function Home() {
               alt="Aozora Academy anime character"
             />
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
-            <div className="art-caption"><span>AOZORA</span><small>THE SKY IS YOURS</small></div>
+            <div className="art-caption"><span>LEVEL</span><small>THE SKY IS YOURS</small></div>
           </div>
           <div className="art-index">ILLUSTRATION / 001</div>
         </div>
@@ -114,7 +114,7 @@ export default function Home() {
 
       <section className="experience" id="experience">
         <div className="experience-inner section-wrap">
-          <div className="section-kicker">03 / THE AOZORA EXPERIENCE</div>
+          <div className="section-kicker">03 / THE LEVEL EXPERIENCE</div>
           <div className="experience-layout"><h2>Faqat dars emas.<br /><span>Yangi tajriba.</span></h2><div className="experience-points"><p><span>✦</span> Amaliy loyihalar orqali o‘rgan</p><p><span>✦</span> Ilhomlantiruvchi muhitda rivojlan</p><p><span>✦</span> O‘z yo‘lingni o‘zing yarat</p></div></div>
           <div className="experience-bottom"><span>LEARN WITH WONDER</span><span>MADE FOR YOUR NEXT CHAPTER <Star size={13} /></span></div>
         </div>
