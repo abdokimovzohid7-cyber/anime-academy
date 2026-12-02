@@ -398,3 +398,35 @@ html[data-theme="dark"] .hero-art .note-star{
   .hero-art .note-bottom{left:1%;bottom:13%}
 }
 @media(prefers-reduced-motion:reduce){.hero-art .note-top,.hero-art .note-bottom{animation:none}}
+
+
+/* Day/night scenic background layer using the user's uploaded artwork */
+main{position:relative;isolation:isolate}
+.site-background{
+  position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(246,251,255,.88),rgba(246,251,255,.88)),url("/images/day-background.png");
+  background-size:cover;background-position:center;background-repeat:no-repeat;
+  opacity:1;transition:background-image .45s ease,filter .45s ease;
+}
+main> :not(.site-background){position:relative;z-index:1}
+.hero{
+  background:radial-gradient(ellipse at 74% 40%,rgba(225,245,255,.74) 0%,rgba(242,250,255,.76) 37%,rgba(247,251,255,.78) 70%);
+}
+.intro{background:transparent}
+.courses{background:rgba(255,255,255,.78);backdrop-filter:blur(3px)}
+.experience{background:rgba(232,247,255,.82)}
+.join{background:transparent}
+.footer{background:rgba(255,255,255,.76);backdrop-filter:blur(8px)}
+html[data-theme="dark"] .site-background{
+  background-image:linear-gradient(rgba(12,22,33,.86),rgba(12,22,33,.86)),url("/images/night-background.png");
+}
+html[data-theme="dark"] .hero{
+  background:radial-gradient(ellipse at 74% 40%,rgba(32,61,82,.72) 0%,rgba(23,43,61,.76) 38%,rgba(16,27,41,.8) 72%);
+}
+html[data-theme="dark"] .courses{background:rgba(20,34,49,.82)}
+html[data-theme="dark"] .experience{background:rgba(23,45,62,.82)}
+html[data-theme="dark"] .footer{background:rgba(14,24,36,.82)}
+@media(max-width:760px){
+  .site-background{background-position:center;background-attachment:scroll}
+}
+@media(prefers-reduced-motion:reduce){.site-background{transition:none}}
