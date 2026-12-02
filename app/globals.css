@@ -896,3 +896,69 @@ html[data-theme="dark"] .art-stage .stage-halo{
 @media(prefers-reduced-motion:reduce){
   .hero-anime-image{animation:none!important}
 }
+
+
+/* Final character-edge animation: a narrow highlight travels around the
+   transparent PNG silhouette. No orbit, ring, or floating outline. */
+.hero-art .orbit,
+.hero-art .art-sun,
+.art-stage .stage-halo{
+  display:none!important;
+}
+.hero-anime-image{
+  outline:0!important;
+  border:0!important;
+  box-shadow:none!important;
+  animation:hero-character-float 5.5s ease-in-out infinite,
+           contour-light-travel 3.4s linear infinite!important;
+  will-change:filter;
+}
+@keyframes contour-light-travel{
+  0%,100%{
+    filter:drop-shadow(0 -1px 0 rgba(255,255,255,.98))
+           drop-shadow(0 -2px 2px rgba(125,221,255,.92))
+           drop-shadow(0 -4px 5px rgba(77,177,255,.42));
+  }
+  12.5%{
+    filter:drop-shadow(1px -1px 0 rgba(255,255,255,.98))
+           drop-shadow(2px -1px 2px rgba(125,221,255,.92))
+           drop-shadow(3px -2px 5px rgba(77,177,255,.42));
+  }
+  25%{
+    filter:drop-shadow(1px 0 0 rgba(255,255,255,.98))
+           drop-shadow(2px 0 2px rgba(125,221,255,.92))
+           drop-shadow(4px 0 5px rgba(77,177,255,.42));
+  }
+  37.5%{
+    filter:drop-shadow(1px 1px 0 rgba(255,255,255,.98))
+           drop-shadow(2px 2px 2px rgba(125,221,255,.92))
+           drop-shadow(3px 3px 5px rgba(77,177,255,.42));
+  }
+  50%{
+    filter:drop-shadow(0 1px 0 rgba(255,255,255,.98))
+           drop-shadow(0 2px 2px rgba(125,221,255,.92))
+           drop-shadow(0 4px 5px rgba(77,177,255,.42));
+  }
+  62.5%{
+    filter:drop-shadow(-1px 1px 0 rgba(255,255,255,.98))
+           drop-shadow(-2px 2px 2px rgba(125,221,255,.92))
+           drop-shadow(-3px 3px 5px rgba(77,177,255,.42));
+  }
+  75%{
+    filter:drop-shadow(-1px 0 0 rgba(255,255,255,.98))
+           drop-shadow(-2px 0 2px rgba(125,221,255,.92))
+           drop-shadow(-4px 0 5px rgba(77,177,255,.42));
+  }
+  87.5%{
+    filter:drop-shadow(-1px -1px 0 rgba(255,255,255,.98))
+           drop-shadow(-2px -2px 2px rgba(125,221,255,.92))
+           drop-shadow(-3px -3px 5px rgba(77,177,255,.42));
+  }
+}
+html[data-theme="dark"] .hero-anime-image{
+  animation:hero-character-float 5.5s ease-in-out infinite,
+           contour-light-travel 3.4s linear infinite!important;
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-anime-image{animation:none!important;filter:none!important}
+}
