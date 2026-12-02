@@ -72,10 +72,10 @@ export default function Home() {
             <img
               className="hero-anime-image"
               src="/images/hero-anime.png"
-              alt="LEVEL Academy anime character"
+              alt="LEVEL Academy anime qahramoni"
             />
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
-            <div className="art-caption"><span>LEVEL</span><small>THE SKY IS YOURS</small></div>
+            <div className="art-caption"><span>LEVEL</span><small>OSMON SIZNIKI</small></div>
           </div>
           <div className="art-index">ILLUSTRATION / 001</div>
         </div>
