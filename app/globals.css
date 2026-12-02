@@ -789,4 +789,19 @@ html[data-theme="dark"] .hero-anime-image{
 }
 @media(prefers-reduced-motion:reduce){
   .hero-anime-image{animation:none!important;filter:none!important}
+}/* Character: no contour, outline, shadow rim, or halo filter.
+   Only the artwork's overall brightness gently breathes. */
+.hero-anime-image{
+  outline:0!important;
+  box-shadow:none!important;
+  filter:none!important;
+  animation:float 5.5s ease-in-out infinite, character-image-light 5.2s ease-in-out infinite!important;
+}
+@keyframes character-image-light{
+  0%,100%{filter:brightness(1) saturate(1.02)}
+  50%{filter:brightness(1.045) saturate(1.06)}
+}
+html[data-theme="dark"] .hero-anime-image{filter:none!important}
+@media(prefers-reduced-motion:reduce){
+  .hero-anime-image{animation:none!important;filter:none!important}
 }
