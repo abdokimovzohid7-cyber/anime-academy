@@ -55,11 +55,11 @@ export default function Home() {
               <div className="building-body"><i /><i /><i /><i /><i /></div>
               <div className="building-door" />
             </div>
-            <div className="art-placeholder">
-              <div className="placeholder-spark">✦</div>
-              <div className="placeholder-head"><div className="hair" /><div className="face"><span /><span /></div></div>
-              <div className="placeholder-body"><div className="collar" /><div className="ribbon" /></div>
-            </div>
+            <img
+              className="hero-anime-image"
+              src="/images/hero-anime.png"
+              alt="Aozora Academy anime character"
+            />
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
             <div className="art-caption"><span>AOZORA</span><small>THE SKY IS YOURS</small></div>
           </div>
