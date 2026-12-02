@@ -1975,7 +1975,7 @@ main .course-card .course-card-content > .course-thumb-wrap > .course-thumb {
   padding: 0 !important;
   object-fit: contain !important;
   object-position: center !important;
-  transform: scale(2.05) !important;
+  transform: scale(3.075) !important;
   transform-origin: center center !important;
   border-radius: 0 !important;
 }
