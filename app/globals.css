@@ -235,3 +235,10 @@ html[data-theme="dark"] .hero-anime-image{filter:drop-shadow(0 18px 24px rgba(0,
 .course-card{border-radius:20px}
 .join-card{border-radius:28px}
 @media(max-width:760px){.button-primary{border-radius:15px}.course-card{border-radius:18px}.join-card{border-radius:24px}}
+
+/* Desktop header logo: increase visibility without affecting mobile sizing */
+@media(min-width:761px){
+  .site-header{height:88px}
+  .site-header .level-brand{overflow:visible}
+  .site-header .level-logo-image{width:88px!important;height:88px!important;max-width:88px!important;min-width:88px}
+}
