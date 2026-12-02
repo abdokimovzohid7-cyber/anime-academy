@@ -65,7 +65,7 @@ export default function Home() {
         <div className="hero-grid" />
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-dot" /> KELAJAK SARI BIRINÇI QADAM</div>
-          <h1>Bilim sari<br /><span>yangi</span> <em>ufqlar.</em></h1>
+          <h1 className="hero-title-shine">BILIM SARI<br /><span>YANGI</span> <em>UFQLAR.</em></h1>
           <p className="hero-description">Orzularingiz sari yöl oçadigan bilimlar, ilhomlantiruvçi ustozlar va siz kabi izlanuvçilar bilan birga rivojlaning.</p>
           <div className="hero-actions">
             <a className="button-primary" href="#courses">Kurslarni köriş <ArrowRight size={17} /></a>
