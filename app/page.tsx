@@ -7,9 +7,9 @@ import {
 } from "lucide-react";
 
 const courses = [
-  { number: "01", title: "Creative Design", description: "G‘oyalarni vizual hikoyaga aylantir.", tag: "DESIGN", icon: Compass },
-  { number: "02", title: "Modern Technology", description: "Kelajakni bugundan qurishni boshlang.", tag: "TECH", icon: Zap },
-  { number: "03", title: "Language & Culture", description: "Yangi tillar, yangi imkoniyatlar.", tag: "LANGUAGE", icon: BookOpen },
+  { number: "01", title: "Ijodiy dizayn", description: "G‘oyalarni vizual hikoyaga aylantir.", tag: "DIZAYN", icon: Compass },
+  { number: "02", title: "Zamonaviy texnologiyalar", description: "Kelajakni bugundan qurishni boshlang.", tag: "TEXNOLOGIYA", icon: Zap },
+  { number: "03", title: "Til va madaniyat", description: "Yangi tillar, yangi imkoniyatlar.", tag: "TILLAR", icon: BookOpen },
 ];
 
 export default function Home() {
@@ -19,23 +19,23 @@ export default function Home() {
     <main>
       <div className="announcement"><Sparkles size={14} /> Yangi avlod bilim olamiga xush kelibsiz <ArrowRight size={14} /></div>
       <header className="site-header">
-        <a className="brand level-brand" href="#top" aria-label="LEVEL Academy home">
+        <a className="brand level-brand" href="#top" aria-label="LEVEL Academy bosh sahifasi">
           <img className="level-logo-image" src="/images/level-academy-logo.png" alt="LEVEL Academy" />
         </a>
         <nav className="desktop-nav">
-          <a href="#about">Academy haqida</a>
+          <a href="#about">Akademiya haqida</a>
           <a href="#courses">Kurslar <ChevronDown size={14} /></a>
-          <a href="#experience">Bizning farqimiz</a>
+          <a href="#experience">Bizning ustunligimiz</a>
         </nav>
         <div className="header-actions">
           <button className="header-login" type="button">Kirish</button>
           <a className="header-cta" href="#join">Ro‘yxatdan o‘tish <ArrowRight size={16} /></a>
         </div>
-        <button className="mobile-menu" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen} onClick={() => setMobileOpen((open) => !open)}>{mobileOpen ? <X /> : <Menu />}</button>
+        <button className="mobile-menu" aria-label={mobileOpen ? "Menyuni yopish" : "Menyuni ochish"} aria-expanded={mobileOpen} onClick={() => setMobileOpen((open) => !open)}>{mobileOpen ? <X /> : <Menu />}</button>
         <nav className={`mobile-nav ${mobileOpen ? "is-open" : ""}`} aria-hidden={!mobileOpen}>
-          <a href="#about" onClick={() => setMobileOpen(false)}>Academy haqida</a>
+          <a href="#about" onClick={() => setMobileOpen(false)}>Akademiya haqida</a>
           <a href="#courses" onClick={() => setMobileOpen(false)}>Kurslar</a>
-          <a href="#experience" onClick={() => setMobileOpen(false)}>Bizning farqimiz</a>
+          <a href="#experience" onClick={() => setMobileOpen(false)}>Bizning ustunligimiz</a>
           <button className="mobile-nav-login" type="button" onClick={() => setMobileOpen(false)}>Kirish</button>
           <a className="mobile-nav-cta" href="#join" onClick={() => setMobileOpen(false)}>Ro‘yxatdan o‘tish <ArrowRight size={15} /></a>
         </nav>
@@ -44,24 +44,24 @@ export default function Home() {
       <section className="hero">
         <div className="hero-grid" />
         <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-dot" /> YOUR NEXT CHAPTER STARTS HERE</div>
+          <div className="eyebrow"><span className="eyebrow-dot" /> KELAJAK SARI BIRINCHI QADAMING</div>
           <h1>Bilim sari<br /><span>yangi</span> <em>ufqlar.</em></h1>
-          <p className="hero-description">Orzularingga yo‘l ochadigan bilimlar, ilhom beradigan ustozlar va o‘zingga o‘xshagan izlanuchilar bilan birga o‘s.</p>
+          <p className="hero-description">Orzularingiz sari yo‘l ochadigan bilimlar, ilhomlantiruvchi ustozlar va siz kabi izlanuvchilar bilan birga rivojlaning.</p>
           <div className="hero-actions">
-            <a className="button-primary" href="#courses">Kurslarni kashf et <ArrowRight size={17} /></a>
-            <a className="button-quiet" href="#about"><span className="play-icon">▶</span> Academy bilan tanish</a>
+            <a className="button-primary" href="#courses">Kurslarni ko‘rish <ArrowRight size={17} /></a>
+            <a className="button-quiet" href="#about"><span className="play-icon">▶</span> Akademiya bilan tanishish</a>
           </div>
           <div className="hero-proof">
             <div className="avatar-stack"><span>あ</span><span>学</span><span>夢</span><b>+</b></div>
-            <div><strong>Birga o‘rganamiz</strong><small>Har bir qadam — yangi imkoniyat</small></div>
+            <div><strong>Birgalikda o‘rganamiz</strong><small>Har bir qadam — yangi imkoniyat</small></div>
           </div>
         </div>
 
         <div className="hero-art" aria-label="Anime-inspired academy illustration area">
           <div className="art-sun" />
           <div className="orbit orbit-one" /><div className="orbit orbit-two" />
-          <div className="floating-note note-top"><Sparkles size={15} /> DREAM BIG</div>
-          <div className="floating-note note-bottom"><span className="note-star">✦</span> YOUR STORY, YOUR SKY</div>
+          <div className="floating-note note-top"><Sparkles size={15} /> KATTA ORZU QILING</div>
+          <div className="floating-note note-bottom"><span className="note-star">✦</span> SIZNING HIKOYAINGIZ, SIZNING OSmonINGIZ</div>
           <div className="art-stage">
             <div className="stage-halo" />
             <div className="academy-building">
@@ -79,20 +79,20 @@ export default function Home() {
           </div>
           <div className="art-index">ILLUSTRATION / 001</div>
         </div>
-        <a href="#about" className="scroll-cue"><span><ArrowDown size={15} /></span> SCROLL TO EXPLORE</a>
+        <a href="#about" className="scroll-cue"><span><ArrowDown size={15} /></span> PASTGA O‘TIB, KASHF ETING</a>
       </section>
 
       <section className="intro section-wrap" id="about">
-        <div className="section-kicker">01 / OUR PHILOSOPHY</div>
+        <div className="section-kicker">01 / BIZNING FALSAFAMIZ</div>
         <div className="intro-content">
           <h2>O‘rganish — bu<br /><span>o‘z olamingni</span> yaratish.</h2>
-          <div className="intro-text"><p>Har bir katta hikoya kichik bir qadamdan boshlanadi. Biz o‘sha qadamni ilhom, amaliy bilim va hamjamiyat bilan yengilroq qilamiz.</p><a href="#experience" className="text-link">Biz haqimizda ko‘proq <ArrowRight size={16} /></a></div>
+          <div className="intro-text"><p>Har bir katta hikoya kichik bir qadamdan boshlanadi. Biz o‘sha qadamni ilhom, amaliy bilim va hamjamiyat bilan yengilroq qilamiz.</p><a href="#experience" className="text-link">Akademiya haqida batafsil <ArrowRight size={16} /></a></div>
         </div>
       </section>
 
       <section className="courses section-wrap" id="courses">
         <div className="section-heading">
-          <div><div className="section-kicker">02 / FIND YOUR PATH</div><h2>Qaysi yo‘l <span>seni chorlaydi?</span></h2></div>
+          <div><div className="section-kicker">02 / O‘Z YO‘LINGIZNI TOPING</div><h2>Qaysi yo‘l <span>sizni chorlaydi?</span></h2></div>
           <a className="text-link" href="#join">Barcha kurslar <ArrowRight size={16} /></a>
         </div>
         <div className="course-grid">
@@ -109,17 +109,17 @@ export default function Home() {
 
       <section className="experience" id="experience">
         <div className="experience-inner section-wrap">
-          <div className="section-kicker">03 / THE LEVEL EXPERIENCE</div>
-          <div className="experience-layout"><h2>Faqat dars emas.<br /><span>Yangi tajriba.</span></h2><div className="experience-points"><p><span>✦</span> Amaliy loyihalar orqali o‘rgan</p><p><span>✦</span> Ilhomlantiruvchi muhitda rivojlan</p><p><span>✦</span> O‘z yo‘lingni o‘zing yarat</p></div></div>
-          <div className="experience-bottom"><span>LEARN WITH WONDER</span><span>MADE FOR YOUR NEXT CHAPTER <Star size={13} /></span></div>
+          <div className="section-kicker">03 / LEVEL TAJRIBASI</div>
+          <div className="experience-layout"><h2>Faqat dars emas.<br /><span>Yangi tajriba.</span></h2><div className="experience-points"><p><span>✦</span> Amaliy loyihalar orqali o‘rganing</p><p><span>✦</span> Ilhomlantiruvchi muhitda rivojlaning</p><p><span>✦</span> O‘z yo‘lingizni yarating</p></div></div>
+          <div className="experience-bottom"><span>QIZIQISH BILAN O‘RGANING</span><span>KELAJAGINGIZ UCHUN YARATILGAN <Star size={13} /></span></div>
         </div>
       </section>
 
       <section className="join section-wrap" id="join">
-        <div className="join-card"><div className="join-spark">✦</div><div className="section-kicker">04 / YOUR STORY BEGINS</div><h2>Osmoningni<br /><em>kashf et.</em></h2><p>Keyingi katta qadamingni bugun boshlagin.</p><a className="button-primary" href="https://t.me/" target="_blank" rel="noreferrer">Biz bilan bog‘lan <ArrowRight size={17} /></a><span className="join-foot">YOUR FUTURE IS OPEN</span></div>
+        <div className="join-card"><div className="join-spark">✦</div><div className="section-kicker">04 / SIZNING HIKOYAINGIZ BOSHLANADI</div><h2>Kelajagingizni<br /><em>kashf et.</em></h2><p>Kelajak sari navbatdagi qadamingizni bugun qo‘ying.</p><a className="button-primary" href="https://t.me/" target="_blank" rel="noreferrer">Biz bilan bog‘lanish <ArrowRight size={17} /></a><span className="join-foot">KELAJAGINGIZ SIZNI KUTMOQDA</span></div>
       </section>
 
-      <footer className="footer"><a className="brand level-brand" href="#top" aria-label="LEVEL Academy home"><img className="level-logo-image footer-level-logo" src="/images/level-academy-logo.png" alt="LEVEL Academy" /></a><span>© 2026 LEVEL ACADEMY</span><a href="#top">BACK TO SKY ↑</a></footer>
+      <footer className="footer"><a className="brand level-brand" href="#top" aria-label="LEVEL Academy bosh sahifasi"><img className="level-logo-image footer-level-logo" src="/images/level-academy-logo.png" alt="LEVEL Academy" /></a><span>© 2026 LEVEL ACADEMY</span><a href="#top">YUQORIGA QAYTISH ↑</a></footer>
     </main>
   );
 }
