@@ -1711,13 +1711,13 @@ main > .courses .course-arrow {
 }
 
 
-/* English course image: show the supplied transparent artwork cleanly */
+/* English course card image — stable SVG asset and contained layout */
 main > .courses .course-card-04 .course-thumb-wrap {
   width: 100% !important;
   height: 208px !important;
   flex: 0 0 208px !important;
   margin: 2px 0 14px !important;
-  overflow: visible !important;
+  overflow: hidden !important;
   background: transparent !important;
 }
 main > .courses .course-card-04 .course-thumb {
@@ -1727,9 +1727,7 @@ main > .courses .course-card-04 .course-thumb {
   object-fit: contain !important;
   object-position: center center !important;
 }
-main > .courses .course-card-04 {
-  min-height: 390px !important;
-}
+main > .courses .course-card-04 { min-height: 390px !important; }
 @media (max-width: 760px) {
   main > .courses .course-card-04 .course-thumb-wrap {
     height: 220px !important;
