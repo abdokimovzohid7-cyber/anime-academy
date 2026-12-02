@@ -467,3 +467,60 @@ html[data-theme="dark"] main>.footer{background:rgba(10,19,30,.68)!important}
   main>.hero{background:linear-gradient(180deg,rgba(247,251,255,.72),rgba(242,250,255,.44))!important}
   html[data-theme="dark"] main>.hero{background:linear-gradient(180deg,rgba(13,25,37,.76),rgba(13,25,37,.45))!important}
 }
+
+
+/* Contrast correction: show the uploaded scenic background clearly and keep
+   animated text readable throughout its light sweep. */
+.site-background{
+  background-image:linear-gradient(rgba(246,251,255,.14),rgba(246,251,255,.14)),url("/images/day-background.png")!important;
+}
+html[data-theme="dark"] .site-background{
+  background-image:linear-gradient(rgba(10,19,30,.22),rgba(10,19,30,.22)),url("/images/night-background.png")!important;
+}
+main>.hero{
+  background:linear-gradient(90deg,rgba(247,251,255,.26) 0%,rgba(242,250,255,.12) 58%,rgba(242,250,255,.04) 100%)!important;
+}
+main>.intro{background:rgba(247,251,255,.16)!important}
+main>.courses{background:rgba(255,255,255,.18)!important}
+main>.experience{background:rgba(232,246,255,.22)!important}
+main>.join{background:rgba(247,251,255,.12)!important}
+main>.footer{background:rgba(255,255,255,.34)!important}
+main>.announcement{background:rgba(231,245,253,.78)!important}
+main>.site-header{background:rgba(255,255,255,.82)!important}
+.hero .hero-title-shine{
+  background-image:linear-gradient(110deg,
+    #17344d 0%,#17344d 40%,
+    #4eadd8 46%,#b9eaff 49%,#d8f5ff 50%,#b9eaff 51%,#4eadd8 54%,
+    #17344d 60%,#17344d 100%)!important;
+  background-size:300% 100%!important;
+  animation:hero-title-light 7s linear infinite!important;
+}
+.hero .hero-description{
+  background-image:linear-gradient(100deg,
+    #526f85 0%,#526f85 42%,
+    #78bfdf 48%,#a7e0f8 50%,#78bfdf 52%,
+    #526f85 60%,#526f85 100%)!important;
+  background-size:280% 100%!important;
+  animation:hero-description-flow 10s ease-in-out infinite!important;
+}
+html[data-theme="dark"] .hero .hero-title-shine{
+  background-image:linear-gradient(110deg,
+    #edf7ff 0%,#edf7ff 40%,
+    #70c8ed 46%,#c9efff 49%,#e6f9ff 50%,#c9efff 51%,#70c8ed 54%,
+    #edf7ff 60%,#edf7ff 100%)!important;
+}
+html[data-theme="dark"] .hero .hero-description{
+  background-image:linear-gradient(100deg,
+    #b2c8d9 0%,#b2c8d9 42%,
+    #7bc7e8 48%,#bdeeff 50%,#7bc7e8 52%,
+    #b2c8d9 60%,#b2c8d9 100%)!important;
+}
+@media(max-width:760px){
+  main>.hero{background:linear-gradient(180deg,rgba(247,251,255,.28),rgba(242,250,255,.12))!important}
+  html[data-theme="dark"] main>.hero{background:linear-gradient(180deg,rgba(13,25,37,.50),rgba(13,25,37,.24))!important}
+}
+html[data-theme="dark"] main>.intro{background:rgba(15,27,40,.28)!important}
+html[data-theme="dark"] main>.courses{background:rgba(15,27,40,.28)!important}
+html[data-theme="dark"] main>.experience{background:rgba(20,39,54,.34)!important}
+html[data-theme="dark"] main>.join{background:rgba(15,27,40,.24)!important}
+html[data-theme="dark"] main>.footer{background:rgba(10,19,30,.52)!important}
