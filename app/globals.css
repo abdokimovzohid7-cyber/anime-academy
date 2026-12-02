@@ -589,3 +589,64 @@ html[data-theme="dark"] .hero .hero-description{
 @media(prefers-reduced-motion:reduce){
   .hero .hero-title-shine,.hero .hero-description{animation:none!important}
 }
+
+
+/* Intro/philosophy section contrast fix over the scenic page background */
+main>.intro .section-kicker{
+  color:#164663!important;
+  text-shadow:0 1px 2px rgba(255,255,255,.78)!important;
+  font-weight:800!important;
+}
+main>.intro h2{
+  color:#102e47!important;
+  text-shadow:0 1px 2px rgba(255,255,255,.72)!important;
+}
+main>.intro h2 span{
+  color:#145b7e!important;
+  background:linear-gradient(100deg,#145b7e 0%,#145b7e 38%,#2687b1 48%,#55b9e1 52%,#2687b1 56%,#145b7e 70%,#145b7e 100%)!important;
+  background-size:260% 100%!important;
+  background-position:100% 0!important;
+  -webkit-background-clip:text!important;background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;color:transparent!important;
+  animation:intro-heading-sheen 7s linear infinite!important;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.5));
+}
+main>.intro .intro-text p{
+  color:#173a54!important;
+  -webkit-text-fill-color:#173a54!important;
+  background:none!important;
+  opacity:1!important;
+  font-weight:500!important;
+  text-shadow:0 1px 2px rgba(255,255,255,.82)!important;
+}
+main>.intro .text-link{
+  color:#104f70!important;
+  font-weight:700!important;
+  text-shadow:0 1px 2px rgba(255,255,255,.8)!important;
+  border-color:rgba(16,79,112,.45)!important;
+}
+@keyframes intro-heading-sheen{
+  0%{background-position:100% 0}
+  100%{background-position:-160% 0}
+}
+html[data-theme="dark"] main>.intro .section-kicker{
+  color:#bdeaff!important;text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+html[data-theme="dark"] main>.intro h2{
+  color:#f0f8ff!important;text-shadow:0 2px 4px rgba(0,0,0,.75)!important;
+}
+html[data-theme="dark"] main>.intro h2 span{
+  background-image:linear-gradient(100deg,#bdeaff 0%,#bdeaff 38%,#75c9ef 48%,#d8f5ff 52%,#75c9ef 56%,#bdeaff 70%,#bdeaff 100%)!important;
+  filter:drop-shadow(0 1px 0 rgba(0,0,0,.6));
+}
+html[data-theme="dark"] main>.intro .intro-text p{
+  color:#e0f1fc!important;-webkit-text-fill-color:#e0f1fc!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.85)!important;
+}
+html[data-theme="dark"] main>.intro .text-link{
+  color:#a6e3ff!important;border-color:rgba(166,227,255,.55)!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+@media(prefers-reduced-motion:reduce){
+  main>.intro h2 span{animation:none!important;background-position:50% 0!important}
+}
