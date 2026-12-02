@@ -1473,3 +1473,27 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
   ) !important;
 }
 
+/* Make the traveling edge highlight noticeably longer for easier visibility. */
+.hero-anime-wrap .hero-anime-edge-light {
+  mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 320deg,
+    rgba(255,255,255,.18) 326deg,
+    rgba(255,255,255,.62) 336deg,
+    #fff 344deg,
+    rgba(255,255,255,.78) 352deg,
+    rgba(255,255,255,.25) 358deg,
+    transparent 360deg
+  ) !important;
+  -webkit-mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 320deg,
+    rgba(255,255,255,.18) 326deg,
+    rgba(255,255,255,.62) 336deg,
+    #fff 344deg,
+    rgba(255,255,255,.78) 352deg,
+    rgba(255,255,255,.25) 358deg,
+    transparent 360deg
+  ) !important;
+}
+
