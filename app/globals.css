@@ -62,3 +62,10 @@
 .level-logo-image{display:block;width:76px;height:76px;object-fit:contain;object-position:center;flex:0 0 auto}
 .footer-level-logo{width:62px;height:62px}
 @media (max-width:760px){.level-logo-image{width:66px;height:66px}.footer-level-logo{width:56px;height:56px}}
+
+/* Keep the full logo compact inside the navigation bar */
+.site-header .level-brand{height:100%;width:auto;min-width:0;flex:0 0 auto;overflow:hidden}
+.site-header .level-logo-image{width:48px!important;height:48px!important;max-width:48px!important;min-width:48px;object-fit:contain}
+@media(max-width:760px){
+  .site-header .level-logo-image{width:42px!important;height:42px!important;max-width:42px!important;min-width:42px}
+}
