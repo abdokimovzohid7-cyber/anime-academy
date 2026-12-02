@@ -682,3 +682,30 @@ html[data-theme="dark"] main>.intro .intro-content::before{
 @media(max-width:760px){
   main>.intro .intro-content{padding:24px 20px!important;border-radius:22px!important;gap:20px!important}
 }
+
+/* Give the philosophy phrase a clearer, richer accent */
+.intro h2 span{
+  display:inline-block;
+  color:#237da8!important;
+  background:linear-gradient(100deg,#287da8 0%,#55b9df 42%,#2b8ab8 72%,#237da8 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation:intro-phrase-color 6s ease-in-out infinite;
+  text-shadow:none!important;
+}
+@keyframes intro-phrase-color{
+  0%,100%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+}
+html[data-theme="dark"] .intro h2 span{
+  background:linear-gradient(100deg,#7bd7f4 0%,#b3eaff 42%,#71c9ee 72%,#7bd7f4 100%);
+  background-size:220% 100%;
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+@media(prefers-reduced-motion:reduce){
+  .intro h2 span{animation:none;background-position:50% 50%}
+}
