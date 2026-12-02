@@ -250,3 +250,20 @@ html[data-theme="dark"] .site-header .level-brand{
   padding:0!important;
   border-radius:0!important;
 }
+
+
+/* Dark-mode logo: the supplied PNG itself has a white backdrop.
+   Invert the backdrop to black and screen-blend it into the navy header,
+   while keeping the logo mark bright and readable. */
+html[data-theme="dark"] .site-header .level-logo-image{
+  background:transparent!important;
+  filter:invert(1) hue-rotate(180deg)!important;
+  mix-blend-mode:screen;
+}
+html[data-theme="dark"] .site-header .level-brand{
+  background:transparent!important;
+  background-color:transparent!important;
+  padding:0!important;
+  border:0!important;
+  box-shadow:none!important;
+}
