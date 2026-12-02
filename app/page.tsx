@@ -94,8 +94,7 @@ export default function Home() {
               className="hero-anime-image"
               src="/images/hero-anime.png"
               alt="LEVEL Academy anime qahramoni"
-            />
-      </svg>
+            /> 
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
             <div className="art-caption"><span>LEVEL</span><small>OSMON SIZNIKI</small></div>
           </div>
