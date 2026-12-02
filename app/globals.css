@@ -267,3 +267,30 @@ html[data-theme="dark"] .site-header .level-brand{
   border:0!important;
   box-shadow:none!important;
 }
+
+
+/* Final dark-theme logo fix: invert the dark artwork to light and screen away
+   the inverted black canvas. Use !important to override the base blend rule. */
+html[data-theme="dark"] .site-header a.level-brand{
+  background:transparent!important;
+  background-color:transparent!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
+html[data-theme="dark"] .site-header a.level-brand .level-logo-image{
+  filter:invert(1)!important;
+  mix-blend-mode:screen!important;
+}
+html[data-theme="dark"] .footer a.level-brand{
+  background:transparent!important;
+  background-color:transparent!important;
+  padding:0!important;
+  border:0!important;
+  border-radius:0!important;
+}
+html[data-theme="dark"] .footer a.level-brand .level-logo-image{
+  filter:invert(1)!important;
+  mix-blend-mode:screen!important;
+}
