@@ -772,41 +772,12 @@ html[data-theme="dark"] .scroll-cue span{
 
 
 
-/* A thin luminous streak circles the character in daytime mode. */
-.character-light-orbit{
-  position:absolute;
-  z-index:3;
-  left:50%;
-  top:48%;
-  width:min(112%,620px);
-  height:82%;
-  transform:translate(-50%,-50%);
-  border-radius:50%;
-  pointer-events:none;
-  background:conic-gradient(
-    from 0deg,
-    transparent 0deg,
-    transparent 265deg,
-    rgba(255,255,255,.12) 286deg,
-    rgba(255,255,255,.58) 310deg,
-    #fff 324deg,
-    rgba(218,249,255,.92) 334deg,
-    rgba(255,255,255,.18) 345deg,
-    transparent 360deg
-  );
-  -webkit-mask:radial-gradient(ellipse,transparent 63.8%,#000 64.2%,#000 64.7%,transparent 65.2%);
-  mask:radial-gradient(ellipse,transparent 63.8%,#000 64.2%,#000 64.7%,transparent 65.2%);
-  filter:drop-shadow(0 0 4px rgba(255,255,255,.95)) drop-shadow(0 0 9px rgba(194,239,255,.8));
-  animation:character-light-revolve 5.5s linear infinite;
-}
-@keyframes character-light-revolve{
-  from{transform:translate(-50%,-50%) rotate(0deg)}
-  to{transform:translate(-50%,-50%) rotate(360deg)}
-}
-html[data-theme="dark"] .character-light-orbit{display:none}
-@media(max-width:760px){
-  .character-light-orbit{width:115%;height:78%;top:48%}
-}
-@media(prefers-reduced-motion:reduce){
-  .character-light-orbit{animation:none!important}
-}
+/* A moving white highlight follows the anime character's silhouette. */
+.character-contour-light{position:absolute;z-index:4;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.character-contour-light .contour-base{fill:none;stroke:rgba(255,255,255,.52);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.character-contour-light .contour-glow,.character-contour-light .contour-runner{fill:none;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;pathLength:1000}
+.character-contour-light .contour-glow{stroke:rgba(255,255,255,.72);stroke-width:8;stroke-dasharray:105 895;filter:blur(4px);animation:contour-travel 4.8s linear infinite}
+.character-contour-light .contour-runner{stroke:#fff;stroke-width:2.5;stroke-dasharray:105 895;filter:drop-shadow(0 0 3px rgba(255,255,255,.98)) drop-shadow(0 0 7px rgba(177,233,255,.9));animation:contour-travel 4.8s linear infinite}
+@keyframes contour-travel{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+html[data-theme="dark"] .character-contour-light{display:none}
+@media(prefers-reduced-motion:reduce){.character-contour-light .contour-glow,.character-contour-light .contour-runner{animation:none!important}}
