@@ -11,7 +11,7 @@ const courses = [
   { number: "01", title: "Kompyuter savodxonligi", description: "Kompyuterdan ishonchli va samarali foydalanishni o‘rganing.", tag: "KURS", icon: Monitor, image: "/images/course-computer-akiro.png" },
   { number: "02", title: "Office dasturlari", description: "Word, Excel va PowerPoint bilan amaliy ishlash ko‘nikmalari.", tag: "KURS", icon: FileSpreadsheet, image: "/images/office-option.png" },
   { number: "03", title: "AI mutaxassisi", description: "Sun’iy intellekt vositalaridan foydalanish va yangi imkoniyatlarni kashf etish.", tag: "KURS", icon: BrainCircuit, image: "/images/ai-option.png" },
-  { number: "04", title: "Ingliz tili", description: "Ingliz tili kursi tez kunda platformada!", tag: "TEZ KUNDA", icon: Languages, image: "/images/english-option.png" },
+  { number: "04", title: "Ingliz tili", description: "Ingliz tilini bosqichma-bosqich o‘rganing va muloqot ko‘nikmalaringizni rivojlantiring.", tag: "YANGI KURS", icon: Languages, image: "/images/english-option.png" },
 ];
 
 export default function Home() {
@@ -147,7 +147,7 @@ export default function Home() {
         <div className="course-grid">
           {courses.map((course) => {
             const Icon = course.icon;
-            return <article className="course-card" key={course.number}>
+            return <article className={`course-card course-card-${course.number}`} key={course.number}>
               <div className="course-card-top"><span>{course.number} / YÖNALIŞ</span><span className="course-icon"><Icon size={20} /></span></div>
               <div className="course-card-content"><span className="course-tag">{course.tag}</span><div className="course-thumb-wrap"><img className="course-thumb" src={course.image} alt="" aria-hidden="true" /></div><h3>{course.title}</h3><p>{course.description}</p></div>
               <a href="#join" className="course-arrow" aria-label={course.title}><ArrowUpRightIcon /></a>
