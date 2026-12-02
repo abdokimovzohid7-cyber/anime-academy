@@ -27,12 +27,16 @@ export default function Home() {
           <a href="#courses">Kurslar <ChevronDown size={14} /></a>
           <a href="#experience">Bizning farqimiz</a>
         </nav>
-        <a className="header-cta" href="#join">Ro‘yxatdan o‘tish <ArrowRight size={16} /></a>
+        <div className="header-actions">
+          <button className="header-login" type="button">Kirish</button>
+          <a className="header-cta" href="#join">Ro‘yxatdan o‘tish <ArrowRight size={16} /></a>
+        </div>
         <button className="mobile-menu" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen} onClick={() => setMobileOpen((open) => !open)}>{mobileOpen ? <X /> : <Menu />}</button>
         <nav className={`mobile-nav ${mobileOpen ? "is-open" : ""}`} aria-hidden={!mobileOpen}>
           <a href="#about" onClick={() => setMobileOpen(false)}>Academy haqida</a>
           <a href="#courses" onClick={() => setMobileOpen(false)}>Kurslar</a>
           <a href="#experience" onClick={() => setMobileOpen(false)}>Bizning farqimiz</a>
+          <button className="mobile-nav-login" type="button" onClick={() => setMobileOpen(false)}>Kirish</button>
           <a className="mobile-nav-cta" href="#join" onClick={() => setMobileOpen(false)}>Ro‘yxatdan o‘tish <ArrowRight size={15} /></a>
         </nav>
       </header>
