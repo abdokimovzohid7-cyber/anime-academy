@@ -36,3 +36,17 @@
   .mobile-nav .mobile-nav-cta{margin-top:6px;background:#17344d;color:#fff;border-radius:8px;padding:14px}
   .mobile-menu{width:40px;height:40px;display:grid;place-items:center;border:1px solid #dcecf6;border-radius:12px;background:#fff}
 }
+
+/* LEVEL Academy logo lockup */
+.level-brand{gap:12px;letter-spacing:normal}
+.brand-emblem{width:38px;height:38px;flex:0 0 38px;display:grid;place-items:center;background:#17344d;border-radius:10px}
+.brand-emblem svg{width:26px;height:26px}
+.brand-emblem path{fill:#fff}
+.brand-wordmark{display:flex;flex-direction:column;align-items:flex-start;gap:1px;line-height:1}
+.brand-level{font:800 20px/1 'Manrope',sans-serif;letter-spacing:.11em;color:#17344d}
+.brand-v{color:#a90e25}
+.brand-academy{font:500 8px/1.4 'Manrope',sans-serif;letter-spacing:.43em;color:#71889b;padding-left:2px}
+.footer .brand-emblem{width:34px;height:34px;flex-basis:34px}
+.footer .brand-emblem svg{width:23px;height:23px}
+.footer .brand-level{font-size:18px}
+.footer .brand-academy{font-size:7px}
