@@ -357,3 +357,44 @@ html[data-theme="dark"] .hero .hero-description{
 @media (max-width:760px){
   .hero .hero-title-shine{width:100%;transform:none;letter-spacing:-.055em}
 }
+
+
+/* Premium glass badges in the hero artwork */
+.hero-art .floating-note{
+  min-height:48px;padding:13px 20px;gap:11px;
+  border:1px solid rgba(255,255,255,.92);border-radius:16px;
+  background:linear-gradient(135deg,rgba(255,255,255,.92),rgba(239,249,255,.76));
+  box-shadow:0 12px 34px rgba(64,137,179,.16),inset 0 1px 0 rgba(255,255,255,.95);
+  color:#527f9c;font-size:9px;font-weight:800;letter-spacing:.13em;line-height:1.4;
+  backdrop-filter:blur(18px) saturate(1.35);-webkit-backdrop-filter:blur(18px) saturate(1.35);
+  transition:transform .35s ease,box-shadow .35s ease,border-color .35s ease;
+}
+.hero-art .floating-note svg,.hero-art .floating-note .note-star{
+  flex-shrink:0;color:#69bfe7;filter:drop-shadow(0 2px 5px rgba(88,183,225,.25));
+}
+.hero-art .note-top{right:1.5%;top:12%;animation:badge-drift-top 5.8s ease-in-out infinite}
+.hero-art .note-bottom{left:1.5%;bottom:16%;animation:badge-drift-bottom 6.5s ease-in-out infinite}
+.hero-art .note-star{
+  display:grid;place-items:center;width:24px;height:24px;border-radius:9px;
+  background:linear-gradient(145deg,#eaf8ff,#d9f1fc);font-size:15px;
+}
+.hero-art .floating-note:hover{
+  transform:translateY(-4px);border-color:#bde8fa;
+  box-shadow:0 18px 42px rgba(64,137,179,.22),inset 0 1px 0 rgba(255,255,255,.98);
+}
+@keyframes badge-drift-top{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+@keyframes badge-drift-bottom{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+html[data-theme="dark"] .hero-art .floating-note{
+  color:#d3eafa;border-color:rgba(167,219,247,.22);
+  background:linear-gradient(135deg,rgba(20,43,62,.88),rgba(30,69,94,.72));
+  box-shadow:0 12px 34px rgba(0,0,0,.24),inset 0 1px 0 rgba(255,255,255,.08);
+}
+html[data-theme="dark"] .hero-art .note-star{
+  background:linear-gradient(145deg,rgba(79,153,194,.25),rgba(47,112,151,.25));
+}
+@media(max-width:760px){
+  .hero-art .floating-note{padding:11px 14px;min-height:42px;border-radius:14px;font-size:8px;letter-spacing:.09em}
+  .hero-art .note-top{right:1%;top:9%}
+  .hero-art .note-bottom{left:1%;bottom:13%}
+}
+@media(prefers-reduced-motion:reduce){.hero-art .note-top,.hero-art .note-bottom{animation:none}}
