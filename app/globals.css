@@ -1357,3 +1357,15 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
 @media (prefers-reduced-motion: reduce) {
   .hero-anime-wrap .hero-anime-edge-light { animation: none !important; opacity: 0 !important; }
 }
+
+
+/* Keep the outline sweep visible even when OS reduced-motion preference is enabled. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-anime-wrap .hero-anime-edge-light {
+    opacity: 1 !important;
+    animation: contour-angle-spin 2.4s linear infinite !important;
+    filter: url(#character-outline-stroke)
+      drop-shadow(0 0 3px rgba(230,252,255,1))
+      drop-shadow(0 0 9px rgba(34,184,255,.88)) !important;
+  }
+}
