@@ -1497,3 +1497,79 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
   ) !important;
 }
 
+/* Course section readability and four-course layout. */
+main > .courses .section-kicker {
+  color: #245b7c !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 2px rgba(255,255,255,.65);
+}
+main > .courses .section-heading h2 {
+  color: #122f49 !important;
+  text-shadow: 0 2px 8px rgba(255,255,255,.35);
+}
+main > .courses .section-heading h2 span {
+  color: #17658f !important;
+  text-shadow: 0 2px 8px rgba(255,255,255,.45);
+}
+main > .courses .section-heading .text-link {
+  color: #155f87 !important;
+  border-color: #5fa8d0 !important;
+}
+main > .courses .course-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+main > .courses .course-card {
+  background: rgba(255,255,255,.94) !important;
+  border-color: rgba(180,216,237,.95) !important;
+}
+main > .courses .course-card-top,
+main > .courses .course-card p {
+  color: #526d82 !important;
+}
+main > .courses .course-card h3 {
+  color: #18364f !important;
+  font-size: clamp(18px, 1.35vw, 22px);
+  line-height: 1.35;
+}
+main > .courses .course-tag {
+  color: #247ca8 !important;
+  font-weight: 800;
+}
+@media (max-width: 1250px) {
+  main > .courses .course-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 760px) {
+  main > .courses .course-grid {
+    grid-template-columns: 1fr !important;
+  }
+  main > .courses .section-heading h2 {
+    text-shadow: 0 2px 6px rgba(255,255,255,.55);
+  }
+}
+html[data-theme="dark"] main > .courses .section-heading h2 {
+  color: #f0f8ff !important;
+  text-shadow: none;
+}
+html[data-theme="dark"] main > .courses .section-heading h2 span {
+  color: #8bd7ff !important;
+  text-shadow: none;
+}
+html[data-theme="dark"] main > .courses .section-kicker {
+  color: #a4d9f5 !important;
+  text-shadow: none;
+}
+html[data-theme="dark"] main > .courses .course-card {
+  background: rgba(20,36,52,.96) !important;
+  border-color: #3b607b !important;
+}
+html[data-theme="dark"] main > .courses .course-card h3 {
+  color: #eff8ff !important;
+}
+html[data-theme="dark"] main > .courses .course-card-top,
+html[data-theme="dark"] main > .courses .course-card p {
+  color: #b5cada !important;
+}
+
