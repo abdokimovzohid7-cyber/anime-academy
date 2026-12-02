@@ -1872,38 +1872,40 @@ main > .courses .course-card-content .course-thumb-wrap .course-thumb {
   }
 }
 
-/* Center the course image frame in the card content area, not against its left edge. */
+/* Clean, centered course image layout: full-width content + centered frame. */
+main .course-card .course-card-content {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
 main .course-card .course-card-content > .course-thumb-wrap {
   position: relative !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  width: 84% !important;
-  max-width: 310px !important;
-  margin-left: 0 !important;
-  margin-right: 0 !important;
-}
-@media (max-width: 760px) {
-  main .course-card .course-card-content > .course-thumb-wrap {
-    width: 84% !important;
-    max-width: 290px !important;
-  }
-}
-
-/* Undo the accidental 50% horizontal offset: center via flex alignment only. */
-main .course-card .course-card-content > .course-thumb-wrap {
-  position: static !important;
   left: auto !important;
+  right: auto !important;
   transform: none !important;
   align-self: center !important;
-  margin-left: auto !important;
-  margin-right: auto !important;
+  flex: 0 0 auto !important;
   width: 84% !important;
   max-width: 310px !important;
+  height: 158px !important;
+  margin: 0 auto 8px !important;
+  box-sizing: border-box !important;
+}
+main .course-card .course-card-content > .course-thumb-wrap > .course-thumb {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 !important;
+  object-fit: contain !important;
 }
 @media (max-width: 760px) {
   main .course-card .course-card-content > .course-thumb-wrap {
     width: 84% !important;
     max-width: 290px !important;
+    height: 150px !important;
   }
 }
 
