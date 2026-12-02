@@ -90,11 +90,19 @@ export default function Home() {
               <div className="building-body"><i /><i /><i /><i /><i /></div>
               <div className="building-door" />
             </div>
-            <img
-              className="hero-anime-image"
-              src="/images/hero-anime.png"
-              alt="LEVEL Academy anime qahramoni"
-            /> 
+            <div className="hero-anime-wrap">
+              <img
+                className="hero-anime-image"
+                src="/images/hero-anime.png"
+                alt="LEVEL Academy anime qahramoni"
+              />
+              <img
+                className="hero-anime-edge-light"
+                src="/images/hero-anime.png"
+                alt=""
+                aria-hidden="true"
+              />
+            </div> 
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
             <div className="art-caption"><span>LEVEL</span><small>OSMON SIZNIKI</small></div>
           </div>
