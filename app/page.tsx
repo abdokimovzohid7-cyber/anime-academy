@@ -95,7 +95,11 @@ export default function Home() {
               src="/images/hero-anime.png"
               alt="LEVEL Academy anime qahramoni"
             />
-            <div className="character-light-orbit" aria-hidden="true" />
+            <svg className="character-contour-light" viewBox="0 0 580 500" preserveAspectRatio="none" aria-hidden="true">
+              <path className="contour-base" d="M 228 82 L 218 68 L 211 91 L 197 78 L 195 105 L 179 93 L 184 119 L 166 112 L 176 139 L 159 136 L 171 158 L 156 163 L 174 180 C 160 198 155 216 160 234 C 148 248 139 264 134 282 L 149 307 L 138 337 L 148 369 L 135 405 L 128 470 Q 129 487 146 490 C 193 495 260 494 310 490 L 376 485 Q 391 480 388 454 L 380 410 L 373 371 L 384 340 L 370 313 C 365 291 355 273 344 257 C 357 242 354 224 345 207 C 341 186 326 173 314 163 L 315 140 L 298 148 L 291 125 L 275 137 L 273 112 L 258 124 L 255 99 L 240 110 Z" />
+              <path className="contour-glow" d="M 228 82 L 218 68 L 211 91 L 197 78 L 195 105 L 179 93 L 184 119 L 166 112 L 176 139 L 159 136 L 171 158 L 156 163 L 174 180 C 160 198 155 216 160 234 C 148 248 139 264 134 282 L 149 307 L 138 337 L 148 369 L 135 405 L 128 470 Q 129 487 146 490 C 193 495 260 494 310 490 L 376 485 Q 391 480 388 454 L 380 410 L 373 371 L 384 340 L 370 313 C 365 291 355 273 344 257 C 357 242 354 224 345 207 C 341 186 326 173 314 163 L 315 140 L 298 148 L 291 125 L 275 137 L 273 112 L 258 124 L 255 99 L 240 110 Z" />
+              <path className="contour-runner" d="M 228 82 L 218 68 L 211 91 L 197 78 L 195 105 L 179 93 L 184 119 L 166 112 L 176 139 L 159 136 L 171 158 L 156 163 L 174 180 C 160 198 155 216 160 234 C 148 248 139 264 134 282 L 149 307 L 138 337 L 148 369 L 135 405 L 128 470 Q 129 487 146 490 C 193 495 260 494 310 490 L 376 485 Q 391 480 388 454 L 380 410 L 373 371 L 384 340 L 370 313 C 365 291 355 273 344 257 C 357 242 354 224 345 207 C 341 186 326 173 314 163 L 315 140 L 298 148 L 291 125 L 275 137 L 273 112 L 258 124 L 255 99 L 240 110 Z" />
+            </svg>
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
             <div className="art-caption"><span>LEVEL</span><small>OSMON SIZNIKI</small></div>
           </div>
