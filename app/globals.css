@@ -340,3 +340,20 @@ html[data-theme="dark"] .hero .hero-description{
 @media(prefers-reduced-motion:reduce){
   .hero .hero-title-shine,.hero .hero-description{animation:none;background-position:50% 0}
 }
+
+
+/* Slightly extend the hero headline horizontally on desktop */
+@media (min-width:761px){
+  .hero .hero-title-shine{
+    width:112%;
+    letter-spacing:-.045em;
+    transform:scaleX(1.025);
+    transform-origin:left center;
+  }
+}
+@media (min-width:761px) and (max-width:1050px){
+  .hero .hero-title-shine{width:106%;transform:scaleX(1.015)}
+}
+@media (max-width:760px){
+  .hero .hero-title-shine{width:100%;transform:none;letter-spacing:-.055em}
+}
