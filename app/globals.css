@@ -1730,3 +1730,50 @@ main > .courses .course-card h3 {
   }
 }
 
+/* Compact course cards and lift the artwork closer to the course label. */
+main > .courses .course-card {
+  min-height: 385px !important;
+  padding: 20px !important;
+}
+main > .courses .course-card-content {
+  margin-top: 24px !important;
+}
+main > .courses .course-tag {
+  display: block !important;
+  line-height: 1.2 !important;
+  margin-bottom: 5px !important;
+}
+main > .courses .course-card-content .course-thumb {
+  height: 178px !important;
+  width: 100% !important;
+  margin: 0 0 7px !important;
+  padding: 7px !important;
+  background: rgba(244,250,255,.62) !important;
+}
+main > .courses .course-card h3 {
+  margin: 4px 0 8px !important;
+  line-height: 1.25 !important;
+}
+main > .courses .course-card p {
+  margin: 0 !important;
+  line-height: 1.5 !important;
+}
+main > .courses .course-arrow {
+  right: 18px !important;
+  bottom: 16px !important;
+}
+@media (max-width: 760px) {
+  main > .courses .course-card {
+    min-height: 365px !important;
+    padding: 18px !important;
+  }
+  main > .courses .course-card-content {
+    margin-top: 20px !important;
+  }
+  main > .courses .course-card-content .course-thumb {
+    height: 166px !important;
+    margin-bottom: 6px !important;
+    padding: 5px !important;
+  }
+}
+
