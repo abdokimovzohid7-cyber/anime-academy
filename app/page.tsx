@@ -19,9 +19,17 @@ export default function Home() {
     <main>
       <div className="announcement"><Sparkles size={14} /> Yangi avlod bilim olamiga xush kelibsiz <ArrowRight size={14} /></div>
       <header className="site-header">
-        <a className="brand" href="#" aria-label="Aozora Academy home">
-          <span className="brand-mark"><Star size={19} fill="currentColor" /></span>
-          <span>AOZORA<span className="brand-light"> ACADEMY</span></span>
+        <a className="brand level-brand" href="#top" aria-label="LEVEL Academy home">
+          <span className="brand-emblem" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <path d="M5 4H12V24H28V29H5V4Z" />
+              <path d="M20 4H27V22H22V9H20V4Z" />
+            </svg>
+          </span>
+          <span className="brand-wordmark">
+            <span className="brand-level">LE<span className="brand-v">V</span>EL</span>
+            <span className="brand-academy">ACADEMY</span>
+          </span>
         </a>
         <nav className="desktop-nav">
           <a href="#about">Academy haqida</a>
@@ -116,7 +124,7 @@ export default function Home() {
         <div className="join-card"><div className="join-spark">✦</div><div className="section-kicker">04 / YOUR STORY BEGINS</div><h2>Osmoningni<br /><em>kashf et.</em></h2><p>Keyingi katta qadamingni bugun boshlagin.</p><a className="button-primary" href="https://t.me/" target="_blank" rel="noreferrer">Biz bilan bog‘lan <ArrowRight size={17} /></a><span className="join-foot">YOUR FUTURE IS OPEN</span></div>
       </section>
 
-      <footer className="footer"><a className="brand" href="#"><span className="brand-mark"><Star size={17} fill="currentColor" /></span><span>AOZORA<span className="brand-light"> ACADEMY</span></span></a><span>© 2026 AOZORA ACADEMY</span><a href="#top">BACK TO SKY ↑</a></footer>
+      <footer className="footer"><a className="brand level-brand" href="#top" aria-label="LEVEL Academy home"><span className="brand-emblem" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 4H12V24H28V29H5V4Z" /><path d="M20 4H27V22H22V9H20V4Z" /></svg></span><span className="brand-wordmark"><span className="brand-level">LE<span className="brand-v">V</span>EL</span><span className="brand-academy">ACADEMY</span></span></a><span>© 2026 LEVEL ACADEMY</span><a href="#top">BACK TO SKY ↑</a></footer>
     </main>
   );
 }
