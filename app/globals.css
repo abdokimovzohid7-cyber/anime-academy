@@ -1807,3 +1807,22 @@ main > .courses .course-card h3 {
   }
 }
 
+/* Keep the course image from stretching too wide; preserve its natural ratio. */
+main > .courses .course-card-content .course-thumb {
+  width: 90% !important;
+  max-width: 310px !important;
+  height: 158px !important;
+  align-self: center !important;
+  object-fit: contain !important;
+  padding: 0 !important;
+  background: transparent !important;
+}
+@media (max-width: 760px) {
+  main > .courses .course-card-content .course-thumb {
+    width: 90% !important;
+    max-width: 290px !important;
+    height: 150px !important;
+    object-fit: contain !important;
+  }
+}
+
