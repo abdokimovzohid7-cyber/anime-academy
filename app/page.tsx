@@ -30,6 +30,7 @@ export default function Home() {
 
   return (
     <main>
+      <div className="site-background" aria-hidden="true" />
       <div className="announcement"><Sparkles size={14} /> Yangi avlod bilim olamiga xuş kelibsiz <ArrowRight size={14} /></div>
       <header className="site-header">
         <a className="brand level-brand" href="#top" aria-label="LEVEL Academy boş sahifasi">
