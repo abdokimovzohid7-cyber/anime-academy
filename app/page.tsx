@@ -149,7 +149,7 @@ export default function Home() {
             const Icon = course.icon;
             return <article className="course-card" key={course.number}>
               <div className="course-card-top"><span>{course.number} / YÖNALIŞ</span><span className="course-icon"><Icon size={20} /></span></div>
-              <div className="course-card-content"><span className="course-tag">{course.tag}</span><img className="course-thumb" src={course.image} alt="" aria-hidden="true" /><h3>{course.title}</h3><p>{course.description}</p></div>
+              <div className="course-card-content"><span className="course-tag">{course.tag}</span><div className="course-thumb-wrap"><img className="course-thumb" src={course.image} alt="" aria-hidden="true" /></div><h3>{course.title}</h3><p>{course.description}</p></div>
               <a href="#join" className="course-arrow" aria-label={course.title}><ArrowUpRightIcon /></a>
             </article>;
           })}
