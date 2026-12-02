@@ -1278,3 +1278,82 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
     transform: translateX(-50%) !important;
   }
 }
+
+
+/* Restore the requested animated outline light sweep: edge-only, no center beam. */
+.hero-anime-wrap {
+  position: absolute !important;
+  z-index: 4 !important;
+  left: 50% !important;
+  bottom: 0 !important;
+  width: 88% !important;
+  height: 94% !important;
+  max-width: 500px !important;
+  transform: translateX(-50%) !important;
+  pointer-events: none !important;
+}
+.hero-anime-wrap .hero-anime-image,
+.hero-anime-wrap .hero-anime-edge-light {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  transform: none !important;
+  animation: none !important;
+}
+.hero-anime-wrap .hero-anime-image {
+  z-index: 1 !important;
+  filter: drop-shadow(0 16px 22px rgba(38,75,102,.18)) !important;
+}
+.hero-anime-wrap .hero-anime-edge-light {
+  z-index: 2 !important;
+  opacity: 1 !important;
+  mix-blend-mode: screen !important;
+  filter: url(#character-outline-stroke)
+    drop-shadow(0 0 3px rgba(210,249,255,.98))
+    drop-shadow(0 0 7px rgba(36,194,255,.78)) !important;
+  -webkit-mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 326deg,
+    rgba(255,255,255,.18) 332deg,
+    rgba(255,255,255,.72) 337deg,
+    #fff 341deg,
+    rgba(255,255,255,.65) 345deg,
+    transparent 351deg 360deg
+  ) !important;
+  mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 326deg,
+    rgba(255,255,255,.18) 332deg,
+    rgba(255,255,255,.72) 337deg,
+    #fff 341deg,
+    rgba(255,255,255,.65) 345deg,
+    transparent 351deg 360deg
+  ) !important;
+  animation: contour-angle-spin 2.4s linear infinite !important;
+}
+@property --contour-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes contour-angle-spin {
+  to { --contour-angle: 360deg; }
+}
+html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
+  filter: url(#character-outline-stroke)
+    drop-shadow(0 0 3px rgba(230,252,255,1))
+    drop-shadow(0 0 9px rgba(34,184,255,.88)) !important;
+}
+@media (max-width: 760px) {
+  .hero-anime-wrap { width: 82% !important; height: 90% !important; max-width: 420px !important; }
+}
+@media (max-width: 390px) {
+  .hero-anime-wrap { width: 78% !important; height: 88% !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-anime-wrap .hero-anime-edge-light { animation: none !important; opacity: 0 !important; }
+}
