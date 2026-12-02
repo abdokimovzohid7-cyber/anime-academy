@@ -1711,15 +1711,17 @@ main > .courses .course-arrow {
 }
 
 
-/* English course: dedicated image visibility and framing */
+/* English course image: show the supplied transparent artwork cleanly */
 main > .courses .course-card-04 .course-thumb-wrap {
+  width: 100% !important;
   height: 208px !important;
-  flex-basis: 208px !important;
-  margin-top: 2px !important;
-  margin-bottom: 14px !important;
+  flex: 0 0 208px !important;
+  margin: 2px 0 14px !important;
   overflow: visible !important;
+  background: transparent !important;
 }
 main > .courses .course-card-04 .course-thumb {
+  display: block !important;
   width: 100% !important;
   height: 100% !important;
   object-fit: contain !important;
