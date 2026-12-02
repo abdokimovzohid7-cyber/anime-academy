@@ -242,3 +242,11 @@ html[data-theme="dark"] .hero-anime-image{filter:drop-shadow(0 18px 24px rgba(0,
   .site-header .level-brand{overflow:visible}
   .site-header .level-logo-image{width:88px!important;height:88px!important;max-width:88px!important;min-width:88px}
 }
+
+
+/* Dark theme: remove the light tile behind the header logo */
+html[data-theme="dark"] .site-header .level-brand{
+  background:transparent!important;
+  padding:0!important;
+  border-radius:0!important;
+}
