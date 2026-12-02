@@ -772,24 +772,21 @@ html[data-theme="dark"] .scroll-cue span{
 
 
 
-/* Animate the character artwork's own illumination — no traced outline. */
+/* Character: no contour, outline, shadow rim, or halo filter.
+   Only the artwork's overall brightness gently breathes. */
 .hero-anime-image{
+  outline:0!important;
+  box-shadow:none!important;
+  filter:none!important;
   animation:float 5.5s ease-in-out infinite, character-image-light 5.2s ease-in-out infinite!important;
-  filter:drop-shadow(0 16px 22px rgba(58,142,190,.18)) brightness(1) saturate(1.02)!important;
 }
 @keyframes character-image-light{
-  0%,100%{
-    filter:drop-shadow(0 16px 22px rgba(58,142,190,.16))
-           brightness(1) saturate(1.02);
-  }
-  50%{
-    filter:drop-shadow(0 10px 26px rgba(108,207,255,.34))
-           brightness(1.075) saturate(1.08);
-  }
+  0%,100%{filter:brightness(1) saturate(1.02)}
+  50%{filter:brightness(1.045) saturate(1.06)}
 }
 html[data-theme="dark"] .hero-anime-image{
-  filter:drop-shadow(0 16px 24px rgba(0,0,0,.24)) brightness(1.02) saturate(1.04)!important;
+  filter:none!important;
 }
 @media(prefers-reduced-motion:reduce){
-  .hero-anime-image{animation:float 5.5s ease-in-out infinite!important}
+  .hero-anime-image{animation:none!important;filter:none!important}
 }
