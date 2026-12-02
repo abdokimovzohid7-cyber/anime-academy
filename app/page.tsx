@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowDown, ArrowRight, BookOpen, ChevronDown, Compass,
-  Menu, X, Sparkles, Star, Zap
+  Menu, X, Sparkles, Star, Zap, Sun, Moon
 } from "lucide-react";
 
 const courses = [
@@ -14,6 +14,19 @@ const courses = [
 
 export default function Home() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [theme, setTheme] = useState<"light" | "dark">("light");
+
+  useEffect(() => {
+    const savedTheme = window.localStorage.getItem("level-academy-theme");
+    if (savedTheme === "dark" || savedTheme === "light") setTheme(savedTheme);
+  }, []);
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    window.localStorage.setItem("level-academy-theme", theme);
+  }, [theme]);
+
+  const toggleTheme = () => setTheme((current) => current === "light" ? "dark" : "light");
 
   return (
     <main>
@@ -28,6 +41,9 @@ export default function Home() {
           <a href="#experience">Bizning ustunligimiz</a>
         </nav>
         <div className="header-actions">
+          <button className="theme-toggle" type="button" onClick={toggleTheme} aria-label={theme === "light" ? "Tungi rejimga o‘tish" : "Kunduzgi rejimga o‘tish"} title={theme === "light" ? "Tungi rejim" : "Kunduzgi rejim"}>
+            {theme === "light" ? <Moon size={17} /> : <Sun size={17} />}
+          </button>
           <button className="header-login" type="button">Kirish</button>
           <a className="header-cta" href="#join">Ro‘yxatdan o‘tish <ArrowRight size={16} /></a>
         </div>
@@ -36,6 +52,10 @@ export default function Home() {
           <a href="#about" onClick={() => setMobileOpen(false)}>Akademiya haqida</a>
           <a href="#courses" onClick={() => setMobileOpen(false)}>Kurslar</a>
           <a href="#experience" onClick={() => setMobileOpen(false)}>Bizning ustunligimiz</a>
+          <button className="mobile-theme-toggle" type="button" onClick={toggleTheme}>
+            {theme === "light" ? <Moon size={17} /> : <Sun size={17} />}
+            {theme === "light" ? "Tungi rejim" : "Kunduzgi rejim"}
+          </button>
           <button className="mobile-nav-login" type="button" onClick={() => setMobileOpen(false)}>Kirish</button>
           <a className="mobile-nav-cta" href="#join" onClick={() => setMobileOpen(false)}>Ro‘yxatdan o‘tish <ArrowRight size={15} /></a>
         </nav>
