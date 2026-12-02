@@ -1068,3 +1068,72 @@ html[data-theme="dark"] .hero-anime-image {
     filter: drop-shadow(0 0 3px rgba(35, 205, 255, .65)) !important;
   }
 }
+
+
+/* Visible moving contour highlight layer for the hero character */
+.hero-anime-wrap {
+  position: absolute;
+  z-index: 4;
+  left: 50%;
+  bottom: 0;
+  width: 88%;
+  height: 94%;
+  max-width: 500px;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.hero-anime-wrap .hero-anime-image,
+.hero-anime-wrap .hero-anime-edge-light {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  transform: none !important;
+  animation: none !important;
+}
+.hero-anime-wrap .hero-anime-image {
+  z-index: 1 !important;
+  filter: none !important;
+}
+.hero-anime-wrap .hero-anime-edge-light {
+  z-index: 2;
+  opacity: .95;
+  mix-blend-mode: screen;
+  filter: brightness(1.65) saturate(1.5)
+    drop-shadow(0 0 2px rgba(210,250,255,.95))
+    drop-shadow(0 0 6px rgba(25,195,255,.95))
+    drop-shadow(0 0 13px rgba(0,145,255,.72));
+  -webkit-mask-image: conic-gradient(from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 300deg,
+    rgba(255,255,255,.08) 312deg,
+    rgba(255,255,255,.7) 328deg,
+    #fff 340deg,
+    transparent 360deg);
+  mask-image: conic-gradient(from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 300deg,
+    rgba(255,255,255,.08) 312deg,
+    rgba(255,255,255,.7) 328deg,
+    #fff 340deg,
+    transparent 360deg);
+  animation: contour-angle-spin 2.7s linear infinite !important;
+}
+@property --contour-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+@keyframes contour-angle-spin {
+  to { --contour-angle: 360deg; }
+}
+@media (max-width: 760px) {
+  .hero-anime-wrap { width: 82%; height: 90%; max-width: 420px; }
+}
+@media (max-width: 390px) {
+  .hero-anime-wrap { width: 78%; height: 88%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-anime-wrap .hero-anime-edge-light { animation: none !important; }
+}
