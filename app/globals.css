@@ -430,3 +430,40 @@ html[data-theme="dark"] .footer{background:rgba(14,24,36,.82)}
   .site-background{background-position:center;background-attachment:scroll}
 }
 @media(prefers-reduced-motion:reduce){.site-background{transition:none}}
+
+
+/* Make the day/night artwork a true page-wide background, not a hero-only effect */
+.site-background{
+  position:fixed!important;inset:0!important;z-index:0!important;
+  background-size:cover!important;background-position:center center!important;
+  background-repeat:no-repeat!important;
+  background-attachment:fixed!important;
+  background-image:linear-gradient(rgba(246,251,255,.60),rgba(246,251,255,.60)),url("/images/day-background.png")!important;
+}
+html[data-theme="dark"] .site-background{
+  background-image:linear-gradient(rgba(10,19,30,.48),rgba(10,19,30,.48)),url("/images/night-background.png")!important;
+}
+/* Let the scenery show continuously between page sections */
+main>.announcement{background:rgba(231,245,253,.70)!important}
+main>.site-header{background:rgba(255,255,255,.68)!important}
+main>.hero{
+  background:linear-gradient(90deg,rgba(247,251,255,.76),rgba(242,250,255,.38))!important;
+}
+main>.intro{background:rgba(247,251,255,.34)!important}
+main>.courses{background:rgba(255,255,255,.34)!important;backdrop-filter:none!important}
+main>.experience{background:rgba(232,246,255,.42)!important}
+main>.join{background:rgba(247,251,255,.28)!important}
+main>.footer{background:rgba(255,255,255,.50)!important;backdrop-filter:blur(10px)}
+html[data-theme="dark"] main>.announcement{background:rgba(20,43,59,.72)!important}
+html[data-theme="dark"] main>.site-header{background:rgba(15,27,40,.70)!important}
+html[data-theme="dark"] main>.hero{background:linear-gradient(90deg,rgba(13,25,37,.78),rgba(13,25,37,.42))!important}
+html[data-theme="dark"] main>.intro{background:rgba(15,27,40,.38)!important}
+html[data-theme="dark"] main>.courses{background:rgba(15,27,40,.40)!important}
+html[data-theme="dark"] main>.experience{background:rgba(20,39,54,.48)!important}
+html[data-theme="dark"] main>.join{background:rgba(15,27,40,.32)!important}
+html[data-theme="dark"] main>.footer{background:rgba(10,19,30,.68)!important}
+@media(max-width:760px){
+  .site-background{background-position:center center!important;background-attachment:scroll!important}
+  main>.hero{background:linear-gradient(180deg,rgba(247,251,255,.72),rgba(242,250,255,.44))!important}
+  html[data-theme="dark"] main>.hero{background:linear-gradient(180deg,rgba(13,25,37,.76),rgba(13,25,37,.45))!important}
+}
