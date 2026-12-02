@@ -1,6 +1,9 @@
+"use client";
+
+import { useState } from "react";
 import {
-  ArrowDown, ArrowRight, BookOpen, ChevronDown, Compass, GraduationCap,
-  Menu, Sparkles, Star, Zap
+  ArrowDown, ArrowRight, BookOpen, ChevronDown, Compass,
+  Menu, X, Sparkles, Star, Zap
 } from "lucide-react";
 
 const courses = [
@@ -10,6 +13,8 @@ const courses = [
 ];
 
 export default function Home() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+
   return (
     <main>
       <div className="announcement"><Sparkles size={14} /> Yangi avlod bilim olamiga xush kelibsiz <ArrowRight size={14} /></div>
@@ -24,7 +29,13 @@ export default function Home() {
           <a href="#experience">Bizning farqimiz</a>
         </nav>
         <a className="header-cta" href="#join">Ro‘yxatdan o‘tish <ArrowRight size={16} /></a>
-        <button className="mobile-menu" aria-label="Open menu"><Menu /></button>
+        <button className="mobile-menu" aria-label={mobileOpen ? "Close menu" : "Open menu"} aria-expanded={mobileOpen} onClick={() => setMobileOpen((open) => !open)}>{mobileOpen ? <X /> : <Menu />}</button>
+        <nav className={`mobile-nav ${mobileOpen ? "is-open" : ""}`} aria-hidden={!mobileOpen}>
+          <a href="#about" onClick={() => setMobileOpen(false)}>Academy haqida</a>
+          <a href="#courses" onClick={() => setMobileOpen(false)}>Kurslar</a>
+          <a href="#experience" onClick={() => setMobileOpen(false)}>Bizning farqimiz</a>
+          <a className="mobile-nav-cta" href="#join" onClick={() => setMobileOpen(false)}>Ro‘yxatdan o‘tish <ArrowRight size={15} /></a>
+        </nav>
       </header>
 
       <section className="hero">
