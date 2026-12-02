@@ -113,6 +113,12 @@ export default function Home() {
                 src="/images/hero-anime.png"
                 alt="LEVEL Academy anime qahramoni"
               />
+              <img
+                className="hero-anime-edge-light"
+                src="/images/hero-anime.png"
+                alt=""
+                aria-hidden="true"
+              />
               
             </div> 
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
