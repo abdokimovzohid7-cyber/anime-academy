@@ -839,52 +839,60 @@ html[data-theme="dark"] .hero-anime-image{filter:none!important}
 }
 
 
-/* A subtle rotating white-blue light orbit, centered behind the character */
+/* Character contour light: remove the circular orbit and animate a soft
+   glow that follows the transparent character silhouette only. */
+.hero-art .orbit,
+.hero-art .art-sun,
 .art-stage .stage-halo{
-  width:min(76%,390px)!important;
-  aspect-ratio:1;
-  height:auto!important;
-  left:50%!important;
-  top:50%!important;
-  transform:translate(-50%,-50%)!important;
-  border-color:rgba(151,220,255,.32)!important;
-  box-shadow:0 0 0 24px rgba(255,255,255,.12),0 0 0 48px rgba(255,255,255,.07)!important;
+  display:none!important;
 }
-.art-stage .stage-halo::before{
-  content:"";
-  position:absolute;
-  inset:-16px;
-  border-radius:50%;
-  border:2px solid transparent;
-  background:conic-gradient(from 0deg,transparent 0deg,transparent 235deg,rgba(255,255,255,.15) 270deg,#fff 298deg,#a8edff 312deg,rgba(255,255,255,.08) 330deg,transparent 360deg) border-box;
-  -webkit-mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);
-  -webkit-mask-composite:xor;
-  mask:linear-gradient(#000 0 0) padding-box,linear-gradient(#000 0 0);
-  mask-composite:exclude;
-  filter:drop-shadow(0 0 5px rgba(255,255,255,.75)) drop-shadow(0 0 12px rgba(129,220,255,.55));
-  animation:character-light-orbit 7s linear infinite;
-  pointer-events:none;
+.hero-anime-image{
+  outline:none!important;
+  border:0!important;
+  box-shadow:none!important;
+  mix-blend-mode:normal!important;
+  filter:
+    drop-shadow(0 -1px 2px rgba(255,255,255,.95))
+    drop-shadow(2px 0 5px rgba(153,231,255,.88))
+    drop-shadow(0 0 9px rgba(89,190,255,.48))!important;
+  animation:
+    hero-character-float 5.5s ease-in-out infinite,
+    character-edge-trace 4.8s linear infinite!important;
+  will-change:filter;
 }
-.art-stage .stage-halo::after{
-  content:"";
-  position:absolute;
-  width:8px;height:8px;
-  top:50%;left:50%;
-  margin:-4px;
-  border-radius:50%;
-  background:#fff;
-  box-shadow:0 0 8px 3px rgba(255,255,255,.9),0 0 20px 7px rgba(127,220,255,.55);
-  animation:character-light-orbit 7s linear infinite;
-  transform-origin:center;
-  pointer-events:none;
+@keyframes character-edge-trace{
+  0%,100%{
+    filter:drop-shadow(0 -2px 2px rgba(255,255,255,.98))
+      drop-shadow(2px 0 5px rgba(153,231,255,.9))
+      drop-shadow(0 0 9px rgba(89,190,255,.48));
+  }
+  25%{
+    filter:drop-shadow(2px 0 2px rgba(255,255,255,.98))
+      drop-shadow(0 3px 5px rgba(153,231,255,.9))
+      drop-shadow(0 0 10px rgba(89,190,255,.52));
+  }
+  50%{
+    filter:drop-shadow(0 2px 2px rgba(255,255,255,.98))
+      drop-shadow(-2px 0 5px rgba(153,231,255,.9))
+      drop-shadow(0 0 9px rgba(89,190,255,.48));
+  }
+  75%{
+    filter:drop-shadow(-2px 0 2px rgba(255,255,255,.98))
+      drop-shadow(0 -3px 5px rgba(153,231,255,.9))
+      drop-shadow(0 0 10px rgba(89,190,255,.52));
+  }
 }
-@keyframes character-light-orbit{
-  from{transform:rotate(0deg)}
-  to{transform:rotate(360deg)}
+html[data-theme="dark"] .hero-anime-image{
+  filter:
+    drop-shadow(0 -1px 2px rgba(255,255,255,.96))
+    drop-shadow(2px 0 6px rgba(109,199,255,.95))
+    drop-shadow(0 0 12px rgba(67,151,255,.62))!important;
 }
-html[data-theme="dark"] .art-stage .stage-halo::before{
-  filter:drop-shadow(0 0 6px rgba(160,220,255,.9)) drop-shadow(0 0 16px rgba(83,178,255,.6));
+html[data-theme="dark"] .hero-art .orbit,
+html[data-theme="dark"] .hero-art .art-sun,
+html[data-theme="dark"] .art-stage .stage-halo{
+  display:none!important;
 }
 @media(prefers-reduced-motion:reduce){
-  .art-stage .stage-halo::before,.art-stage .stage-halo::after{animation:none!important}
+  .hero-anime-image{animation:none!important}
 }
