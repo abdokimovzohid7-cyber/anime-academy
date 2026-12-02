@@ -1182,3 +1182,39 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
     opacity: 0 !important;
   }
 }
+
+
+/* FINAL narrow edge-only sweep: no central beam, no broad conic wedge. */
+.hero-anime-wrap .hero-anime-edge-light {
+  opacity: 1 !important;
+  mix-blend-mode: screen !important;
+  filter: url(#character-outline-stroke) !important;
+  -webkit-mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 347deg,
+    rgba(255,255,255,.3) 348deg,
+    rgba(255,255,255,.85) 349deg,
+    #fff 350deg,
+    rgba(255,255,255,.85) 351deg,
+    rgba(255,255,255,.3) 352deg,
+    transparent 353deg 360deg
+  ) !important;
+  mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 347deg,
+    rgba(255,255,255,.3) 348deg,
+    rgba(255,255,255,.85) 349deg,
+    #fff 350deg,
+    rgba(255,255,255,.85) 351deg,
+    rgba(255,255,255,.3) 352deg,
+    transparent 353deg 360deg
+  ) !important;
+  animation: contour-angle-spin 2.4s linear infinite !important;
+}
+.hero-anime-wrap .hero-anime-image {
+  filter: none !important;
+  animation: hero-character-float 5.5s ease-in-out infinite !important;
+}
+html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
+  filter: url(#character-outline-stroke) !important;
+}
