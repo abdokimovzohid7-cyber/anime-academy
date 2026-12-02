@@ -9,7 +9,7 @@ import {
 
 const courses = [
   { number: "01", title: "Kompyuter savodxonligi", description: "Kompyuterdan ishonchli va samarali foydalanishni o‘rganing.", tag: "KURS", icon: Monitor, image: "/images/course-computer-akiro.png" },
-  { number: "02", title: "Office dasturlari", description: "Word, Excel va PowerPoint bilan amaliy ishlash ko‘nikmalari.", tag: "KURS", icon: FileSpreadsheet, image: "/images/course-office.svg" },
+  { number: "02", title: "Office dasturlari", description: "Word, Excel va PowerPoint bilan amaliy ishlash ko‘nikmalari.", tag: "KURS", icon: FileSpreadsheet, image: "/images/office-option.png" },
   { number: "03", title: "AI mutaxassisi", description: "Sun’iy intellekt vositalaridan foydalanish va yangi imkoniyatlarni kashf etish.", tag: "KURS", icon: BrainCircuit, image: "/images/course-ai.svg" },
   { number: "04", title: "Ingliz tili", description: "Ingliz tili kursi tez kunda platformada!", tag: "TEZ KUNDA", icon: Languages, image: "/images/course-english.svg" },
 ];
