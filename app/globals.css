@@ -2014,7 +2014,7 @@ main .course-card p {
 }
 
 
-/* FINAL COURSE IMAGE FIX — single authoritative layout */
+/* FINAL COURSE IMAGE FIX — show full artwork, no zoom or frame */
 main .courses .course-card .course-card-content > .course-thumb-wrap {
   display: flex !important;
   align-items: center !important;
@@ -2031,7 +2031,7 @@ main .courses .course-card .course-card-content > .course-thumb-wrap {
   background: transparent !important;
   box-shadow: none !important;
   border-radius: 0 !important;
-  overflow: hidden !important;
+  overflow: visible !important;
   clip-path: none !important;
   -webkit-mask-image: none !important;
   box-sizing: border-box !important;
@@ -2053,7 +2053,7 @@ main .courses .course-card .course-card-content > .course-thumb-wrap > img.cours
   -webkit-mask-image: none !important;
   object-fit: contain !important;
   object-position: center center !important;
-  transform: scale(1.48) !important;
+  transform: none !important;
   transform-origin: center center !important;
 }
 main .courses .course-card .course-card-content > .course-tag {
@@ -2072,6 +2072,6 @@ main .courses .course-card .course-card-content > h3 {
     margin-bottom: 10px !important;
   }
   main .courses .course-card .course-card-content > .course-thumb-wrap > img.course-thumb {
-    transform: scale(1.42) !important;
+    transform: none !important;
   }
 }
