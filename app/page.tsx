@@ -84,21 +84,7 @@ export default function Home() {
           <div className="floating-note note-top"><Sparkles size={15} /> KATTA ORZU QILING</div>
           <div className="floating-note note-bottom"><span className="note-star">✦</span> HIKOYAINGIZ — ÖZ OSMONINGIZ</div>
           <div className="art-stage">
-            <svg className="character-outline-filter" aria-hidden="true" width="0" height="0" style={{ position: "absolute" }}>
-              <defs>
-                <filter id="character-outline-stroke" x="-18%" y="-18%" width="136%" height="136%" colorInterpolationFilters="sRGB">
-                  <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="expandedAlpha" />
-                  <feComposite in="expandedAlpha" in2="SourceAlpha" operator="out" result="outerEdge" />
-                  <feFlood floodColor="#eafcff" result="edgeColor" />
-                  <feComposite in="edgeColor" in2="outerEdge" operator="in" result="whiteEdge" />
-                  <feGaussianBlur in="whiteEdge" stdDeviation="2.2" result="edgeGlow" />
-                  <feMerge>
-                    <feMergeNode in="edgeGlow" />
-                    <feMergeNode in="whiteEdge" />
-                  </feMerge>
-                </filter>
-              </defs>
-            </svg>
+            
             
             <div className="stage-halo" />
             <div className="academy-building">
@@ -112,12 +98,7 @@ export default function Home() {
                 src="/images/hero-anime.png"
                 alt="LEVEL Academy anime qahramoni"
               />
-              <img
-                className="hero-anime-edge-light"
-                src="/images/hero-anime.png"
-                alt=""
-                aria-hidden="true"
-              />
+              
             </div> 
             <div className="cloud cloud-left" /><div className="cloud cloud-right" />
             <div className="art-caption"><span>LEVEL</span><small>OSMON SIZNIKI</small></div>
