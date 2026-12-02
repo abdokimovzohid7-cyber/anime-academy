@@ -1668,8 +1668,9 @@ main > .courses .course-thumb-wrap > .course-thumb {
   clip-path: none !important;
   -webkit-mask-image: none !important;
   object-fit: contain !important;
+  object-fit: contain !important;
   object-position: center center !important;
-  transform: scale(1.28) !important;
+  transform: none !important;
   transform-origin: center center !important;
 }
 main > .courses .course-card h3 {
