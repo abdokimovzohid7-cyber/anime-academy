@@ -2013,3 +2013,65 @@ main .course-card p {
   }
 }
 
+
+/* FINAL COURSE IMAGE FIX — single authoritative layout */
+main .courses .course-card .course-card-content > .course-thumb-wrap {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  position: relative !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 176px !important;
+  flex: 0 0 176px !important;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  overflow: hidden !important;
+  clip-path: none !important;
+  -webkit-mask-image: none !important;
+  box-sizing: border-box !important;
+}
+main .courses .course-card .course-card-content > .course-thumb-wrap > img.course-thumb {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  clip-path: none !important;
+  -webkit-mask-image: none !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+  transform: scale(1.48) !important;
+  transform-origin: center center !important;
+}
+main .courses .course-card .course-card-content > .course-tag {
+  display: block !important;
+  margin: 0 0 10px !important;
+}
+main .courses .course-card .course-card-content > h3 {
+  margin: 4px 0 8px !important;
+}
+@media (max-width: 760px) {
+  main .courses .course-card .course-card-content > .course-thumb-wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 176px !important;
+    flex-basis: 176px !important;
+    margin-bottom: 10px !important;
+  }
+  main .courses .course-card .course-card-content > .course-thumb-wrap > img.course-thumb {
+    transform: scale(1.42) !important;
+  }
+}
