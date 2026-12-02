@@ -1137,3 +1137,48 @@ html[data-theme="dark"] .hero-anime-image {
 @media (prefers-reduced-motion: reduce) {
   .hero-anime-wrap .hero-anime-edge-light { animation: none !important; }
 }
+
+
+/* TRUE outline sweep: SVG extracts only the transparent PNG's outer alpha edge. */
+.hero-anime-wrap .hero-anime-edge-light {
+  opacity: 1 !important;
+  mix-blend-mode: screen !important;
+  filter: url(#character-outline-stroke)
+    drop-shadow(0 0 3px rgba(210, 249, 255, .98))
+    drop-shadow(0 0 8px rgba(36, 194, 255, .88)) !important;
+  -webkit-mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 326deg,
+    rgba(255,255,255,.22) 332deg,
+    rgba(255,255,255,.85) 337deg,
+    #fff 341deg,
+    rgba(255,255,255,.75) 345deg,
+    transparent 351deg 360deg
+  ) !important;
+  mask-image: conic-gradient(
+    from var(--contour-angle, 0deg) at 50% 50%,
+    transparent 0deg 326deg,
+    rgba(255,255,255,.22) 332deg,
+    rgba(255,255,255,.85) 337deg,
+    #fff 341deg,
+    rgba(255,255,255,.75) 345deg,
+    transparent 351deg 360deg
+  ) !important;
+  animation: contour-angle-spin 2.4s linear infinite !important;
+}
+.hero-anime-wrap .hero-anime-image {
+  filter: none !important;
+}
+html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
+  filter: url(#character-outline-stroke)
+    drop-shadow(0 0 3px rgba(230, 252, 255, 1))
+    drop-shadow(0 0 10px rgba(34, 184, 255, .98)) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-anime-wrap .hero-anime-edge-light {
+    animation: none !important;
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    opacity: 0 !important;
+  }
+}
