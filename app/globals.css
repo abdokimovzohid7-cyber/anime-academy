@@ -1218,3 +1218,63 @@ html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
 html[data-theme="dark"] .hero-anime-wrap .hero-anime-edge-light {
   filter: url(#character-outline-stroke) !important;
 }
+
+
+/* Restore the original hero character appearance; remove the animated center beam overlay. */
+.hero-anime-wrap {
+  position: absolute !important;
+  inset: 0 !important;
+  left: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  transform: none !important;
+  pointer-events: none !important;
+}
+.hero-anime-wrap .hero-anime-edge-light {
+  display: none !important;
+  animation: none !important;
+  filter: none !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+}
+.hero-anime-wrap .hero-anime-image {
+  display: block !important;
+  position: absolute !important;
+  z-index: 5 !important;
+  left: 50% !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 500px !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  transform: translateX(-50%) !important;
+  mix-blend-mode: normal !important;
+  filter: drop-shadow(0 16px 22px rgba(38,75,102,.18)) !important;
+  animation: hero-character-float 5.5s ease-in-out infinite !important;
+}
+.art-stage .stage-halo {
+  display: block !important;
+}
+@media (max-width: 760px) {
+  .hero-anime-wrap { width: 100% !important; height: 100% !important; }
+  .hero-anime-wrap .hero-anime-image {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 460px !important;
+  }
+}
+@media (max-width: 390px) {
+  .hero-anime-wrap .hero-anime-image {
+    width: 100% !important;
+    height: 100% !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-anime-wrap .hero-anime-image {
+    animation: none !important;
+    transform: translateX(-50%) !important;
+  }
+}
