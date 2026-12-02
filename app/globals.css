@@ -1573,3 +1573,41 @@ html[data-theme="dark"] main > .courses .course-card p {
   color: #b5cada !important;
 }
 
+/* FINAL course heading contrast fix: prevent inherited transparent/animated text fills. */
+main > .courses .section-heading h2,
+main > .courses .section-heading h2 span,
+main > .courses .section-heading h2 em {
+  opacity: 1 !important;
+  visibility: visible !important;
+  background: none !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: #15334c !important;
+  color: #15334c !important;
+  filter: none !important;
+  text-shadow: 0 2px 4px rgba(255,255,255,.78) !important;
+}
+main > .courses .section-heading h2 span {
+  color: #075f91 !important;
+  -webkit-text-fill-color: #075f91 !important;
+  font-weight: 800 !important;
+}
+main > .courses .section-kicker {
+  color: #174d6d !important;
+  -webkit-text-fill-color: #174d6d !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 3px rgba(255,255,255,.9) !important;
+}
+html[data-theme="dark"] main > .courses .section-heading h2,
+html[data-theme="dark"] main > .courses .section-heading h2 span,
+html[data-theme="dark"] main > .courses .section-heading h2 em {
+  color: #f2f9ff !important;
+  -webkit-text-fill-color: #f2f9ff !important;
+  text-shadow: 0 2px 5px rgba(0,0,0,.8) !important;
+}
+html[data-theme="dark"] main > .courses .section-heading h2 span {
+  color: #9bdfff !important;
+  -webkit-text-fill-color: #9bdfff !important;
+}
+
