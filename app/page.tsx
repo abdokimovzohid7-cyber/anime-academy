@@ -7,9 +7,9 @@ import {
 } from "lucide-react";
 
 const courses = [
-  { number: "01", title: "Ijodiy dizayn", description: "G‘oyalarni vizual hikoyaga aylantir.", tag: "DIZAYN", icon: Compass },
-  { number: "02", title: "Zamonaviy texnologiyalar", description: "Kelajakni bugundan qurishni boshlang.", tag: "TEXNOLOGIYA", icon: Zap },
-  { number: "03", title: "Til va madaniyat", description: "Yangi tillar, yangi imkoniyatlar.", tag: "TILLAR", icon: BookOpen },
+  { number: "01", title: "Ijodiy dizayn", description: "G‘oyalaringizni vizual hikoyaga aylantiring.", tag: "DIZAYN", icon: Compass },
+  { number: "02", title: "Zamonaviy texnologiyalar", description: "Kelajak texnologiyalarini bugundan o‘rganishni boshlang.", tag: "TEXNOLOGIYA", icon: Zap },
+  { number: "03", title: "Til va madaniyat", description: "Yangi tillar va madaniyatlar — yangi imkoniyatlar.", tag: "TILLAR", icon: BookOpen },
 ];
 
 export default function Home() {
@@ -44,7 +44,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-grid" />
         <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-dot" /> KELAJAK SARI BIRINCHI QADAMING</div>
+          <div className="eyebrow"><span className="eyebrow-dot" /> KELAJAK SARI BIRINCHI QADAM</div>
           <h1>Bilim sari<br /><span>yangi</span> <em>ufqlar.</em></h1>
           <p className="hero-description">Orzularingiz sari yo‘l ochadigan bilimlar, ilhomlantiruvchi ustozlar va siz kabi izlanuvchilar bilan birga rivojlaning.</p>
           <div className="hero-actions">
@@ -61,7 +61,7 @@ export default function Home() {
           <div className="art-sun" />
           <div className="orbit orbit-one" /><div className="orbit orbit-two" />
           <div className="floating-note note-top"><Sparkles size={15} /> KATTA ORZU QILING</div>
-          <div className="floating-note note-bottom"><span className="note-star">✦</span> SIZNING HIKOYAINGIZ, SIZNING OSmonINGIZ</div>
+          <div className="floating-note note-bottom"><span className="note-star">✦</span> HIKOYAINGIZ — O‘Z OSMONINGIZ</div>
           <div className="art-stage">
             <div className="stage-halo" />
             <div className="academy-building">
@@ -85,8 +85,8 @@ export default function Home() {
       <section className="intro section-wrap" id="about">
         <div className="section-kicker">01 / BIZNING FALSAFAMIZ</div>
         <div className="intro-content">
-          <h2>O‘rganish — bu<br /><span>o‘z olamingni</span> yaratish.</h2>
-          <div className="intro-text"><p>Har bir katta hikoya kichik bir qadamdan boshlanadi. Biz o‘sha qadamni ilhom, amaliy bilim va hamjamiyat bilan yengilroq qilamiz.</p><a href="#experience" className="text-link">Akademiya haqida batafsil <ArrowRight size={16} /></a></div>
+          <h2>O‘rganish — bu<br /><span>o‘z olamingizni</span> yaratish.</h2>
+          <div className="intro-text"><p>Har bir katta hikoya kichik bir qadamdan boshlanadi. Biz bu yo‘lni ilhom, amaliy bilim va hamjamiyat yordamida osonlashtiramiz.</p><a href="#experience" className="text-link">Akademiya haqida batafsil <ArrowRight size={16} /></a></div>
         </div>
       </section>
 
@@ -99,7 +99,7 @@ export default function Home() {
           {courses.map((course) => {
             const Icon = course.icon;
             return <article className="course-card" key={course.number}>
-              <div className="course-card-top"><span>{course.number} / PATH</span><span className="course-icon"><Icon size={20} /></span></div>
+              <div className="course-card-top"><span>{course.number} / YO‘NALISH</span><span className="course-icon"><Icon size={20} /></span></div>
               <div className="course-card-content"><span className="course-tag">{course.tag}</span><h3>{course.title}</h3><p>{course.description}</p></div>
               <a href="#join" className="course-arrow" aria-label={course.title}><ArrowUpRightIcon /></a>
             </article>;
@@ -116,7 +116,7 @@ export default function Home() {
       </section>
 
       <section className="join section-wrap" id="join">
-        <div className="join-card"><div className="join-spark">✦</div><div className="section-kicker">04 / SIZNING HIKOYAINGIZ BOSHLANADI</div><h2>Kelajagingizni<br /><em>kashf et.</em></h2><p>Kelajak sari navbatdagi qadamingizni bugun qo‘ying.</p><a className="button-primary" href="https://t.me/" target="_blank" rel="noreferrer">Biz bilan bog‘lanish <ArrowRight size={17} /></a><span className="join-foot">KELAJAGINGIZ SIZNI KUTMOQDA</span></div>
+        <div className="join-card"><div className="join-spark">✦</div><div className="section-kicker">04 / SIZNING HIKOYAINGIZ BOSHLANADI</div><h2>Kelajagingizni<br /><em>kashf eting.</em></h2><p>Kelajak sari navbatdagi qadamingizni bugun qo‘ying.</p><a className="button-primary" href="https://t.me/" target="_blank" rel="noreferrer">Biz bilan bog‘lanish <ArrowRight size={17} /></a><span className="join-foot">KELAJAGINGIZ SIZNI KUTMOQDA</span></div>
       </section>
 
       <footer className="footer"><a className="brand level-brand" href="#top" aria-label="LEVEL Academy bosh sahifasi"><img className="level-logo-image footer-level-logo" src="/images/level-academy-logo.png" alt="LEVEL Academy" /></a><span>© 2026 LEVEL ACADEMY</span><a href="#top">YUQORIGA QAYTISH ↑</a></footer>
