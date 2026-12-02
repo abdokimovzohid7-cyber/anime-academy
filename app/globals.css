@@ -805,3 +805,35 @@ html[data-theme="dark"] .hero-anime-image{filter:none!important}
 @media(prefers-reduced-motion:reduce){
   .hero-anime-image{animation:none!important;filter:none!important}
 }
+
+
+/* Keep the character fully inside the art frame on narrow screens */
+.hero-art{min-width:0}
+.art-stage{position:relative;overflow:hidden}
+.hero-anime-image{
+  left:50%!important;
+  bottom:0!important;
+  width:88%!important;
+  height:94%!important;
+  max-width:500px!important;
+  object-fit:contain!important;
+  object-position:center bottom!important;
+  transform:translateX(-50%)!important;
+  animation:hero-character-float 5.5s ease-in-out infinite,character-image-light 5.2s ease-in-out infinite!important;
+}
+@media(max-width:760px){
+  .hero-art{width:100%;min-width:0}
+  .art-stage{width:100%;max-width:500px;margin-inline:auto}
+  .hero-anime-image{
+    width:82%!important;
+    height:90%!important;
+    max-width:420px!important;
+    object-position:center bottom!important;
+  }
+}
+@media(max-width:390px){
+  .hero-anime-image{width:78%!important;height:88%!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-anime-image{animation:none!important;transform:translateX(-50%)!important}
+}
