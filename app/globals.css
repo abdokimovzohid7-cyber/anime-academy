@@ -1826,3 +1826,13 @@ main > .courses .course-card-content .course-thumb {
   }
 }
 
+/* Smoothly clip the course artwork to rounded corners without stretching. */
+main > .courses .course-card-content .course-thumb {
+  display: block !important;
+  border-radius: 18px !important;
+  overflow: hidden !important;
+  clip-path: inset(0 round 18px) !important;
+  -webkit-mask-image: -webkit-radial-gradient(white, black) !important;
+  object-fit: contain !important;
+}
+
