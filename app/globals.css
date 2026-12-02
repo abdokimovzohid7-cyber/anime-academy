@@ -1709,3 +1709,28 @@ main > .courses .course-arrow {
     transform: none !important;
   }
 }
+
+
+/* English course: dedicated image visibility and framing */
+main > .courses .course-card-04 .course-thumb-wrap {
+  height: 208px !important;
+  flex-basis: 208px !important;
+  margin-top: 2px !important;
+  margin-bottom: 14px !important;
+  overflow: visible !important;
+}
+main > .courses .course-card-04 .course-thumb {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center center !important;
+}
+main > .courses .course-card-04 {
+  min-height: 390px !important;
+}
+@media (max-width: 760px) {
+  main > .courses .course-card-04 .course-thumb-wrap {
+    height: 220px !important;
+    flex-basis: 220px !important;
+  }
+}
