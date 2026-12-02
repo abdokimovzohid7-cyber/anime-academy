@@ -1668,7 +1668,6 @@ main > .courses .course-thumb-wrap > .course-thumb {
   clip-path: none !important;
   -webkit-mask-image: none !important;
   object-fit: contain !important;
-  object-fit: contain !important;
   object-position: center center !important;
   transform: none !important;
   transform-origin: center center !important;
@@ -1706,6 +1705,7 @@ main > .courses .course-arrow {
     margin-bottom: 10px !important;
   }
   main > .courses .course-thumb-wrap > .course-thumb {
-    transform: scale(1.22) !important;
+    object-fit: contain !important;
+    transform: none !important;
   }
 }
