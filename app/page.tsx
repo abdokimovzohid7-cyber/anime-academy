@@ -3,13 +3,15 @@
 import { useEffect, useState } from "react";
 import {
   ArrowDown, ArrowRight, BookOpen, ChevronDown, Compass,
-  Menu, X, Sparkles, Star, Zap, Sun, Moon
+  Menu, X, Sparkles, Star, Zap, Sun, Moon,
+  Monitor, FileSpreadsheet, BrainCircuit, Languages
 } from "lucide-react";
 
 const courses = [
-  { number: "01", title: "Ijodiy dizayn", description: "Ğoyalaringizni vizual hikoyaga aylantiring.", tag: "DIZAYN", icon: Compass },
-  { number: "02", title: "Zamonaviy texnologiyalar", description: "Kelajak texnologiyalarini bugundan örganişni boşlang.", tag: "TEXNOLOGIYA", icon: Zap },
-  { number: "03", title: "Til va madaniyat", description: "Yangi tillar va madaniyatlar — yangi imkoniyatlar.", tag: "TILLAR", icon: BookOpen },
+  { number: "01", title: "Kompyuter savodxonligi", description: "Kompyuterdan ishonchli va samarali foydalanishni o‘rganing.", tag: "KURS", icon: Monitor },
+  { number: "02", title: "Office dasturlari", description: "Word, Excel va PowerPoint bilan amaliy ishlash ko‘nikmalari.", tag: "KURS", icon: FileSpreadsheet },
+  { number: "03", title: "AI mutaxassisi", description: "Sun’iy intellekt vositalaridan foydalanish va yangi imkoniyatlarni kashf etish.", tag: "KURS", icon: BrainCircuit },
+  { number: "04", title: "Ingliz tili", description: "Ingliz tili kursi tez kunda platformada!", tag: "TEZ KUNDA", icon: Languages },
 ];
 
 export default function Home() {
